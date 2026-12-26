@@ -1,0 +1,12 @@
+{
+	"wakamo": [
+		{
+			"type": "icon_state",
+			"icon_state": "halo_wakamo",
+			"blend_mode": "overlay",
+			"color_ids": [
+				1
+			]
+		}
+	]
+}

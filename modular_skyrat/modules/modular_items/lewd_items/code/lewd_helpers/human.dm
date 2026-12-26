@@ -1,0 +1,296 @@
+/mob/living/carbon/human
+	// SPLURT EDIT REMOVAL - Moving lewd variables to /mob/living, see modular_zzplurt/code/modules/mob/living/living_lewd.dm
+	// var/arousal = 0
+	// var/pleasure = 0
+	// var/pain = 0
+	var/arousal_goal = 0
+
+	// var/pain_limit = 0
+	// var/arousal_status = AROUSAL_NONE
+	// SPLURT EDIT END
+
+	// Add variables for slots to the human class
+	var/obj/item/vagina = null
+	var/obj/item/anus = null
+	var/obj/item/nipples = null
+	var/obj/item/penis = null
+
+/*
+*	This code needed to determine if the human is naked in that part of body or not
+*	You can use this for your own stuff if you want, haha.
+*/
+
+/// Are we wearing something that covers our chest?
+/mob/living/carbon/human/is_topless()	// SPLURT EDIT - INTERACTIONS - Now is a continuation of the same proc in modular_zzplurt\code\modules\mob\living\living_lewd.dm
+	return (!(wear_suit) || !(wear_suit.body_parts_covered & CHEST)) && (!(w_uniform) || !(w_uniform.body_parts_covered & CHEST))
+
+/// Are we wearing something that covers our groin?
+/mob/living/carbon/human/is_bottomless()	// SPLURT EDIT - INTERACTIONS - Now is a continuation of the same proc in modular_zzplurt\code\modules\mob\living\living_lewd.dm
+	return (!(wear_suit) || !(wear_suit.body_parts_covered & GROIN)) && (!(w_uniform) || !(w_uniform.body_parts_covered & GROIN))
+
+/// Are we wearing something that covers our shoes?
+/mob/living/carbon/human/is_barefoot()	// SPLURT EDIT - INTERACTIONS - Now is a continuation of the same proc in modular_zzplurt\code\modules\mob\living\living_lewd.dm
+	return (!(wear_suit) || !(wear_suit.body_parts_covered & GROIN)) && (!(shoes) || !(shoes.body_parts_covered & FEET))
+
+/mob/living/carbon/human/proc/is_hands_uncovered()
+	return (gloves?.body_parts_covered & ARMS)
+
+/mob/living/carbon/human/proc/is_head_uncovered()
+	return (head?.body_parts_covered & HEAD)
+
+/* SPLURT EDIT REMOVAL - Interactions - Refractored in modular
+/// Returns true if the human has an accessible penis for the parameter. Accepts any of the `REQUIRE_GENITAL_` defines.
+/mob/living/carbon/human/proc/has_penis(required_state = REQUIRE_GENITAL_ANY)
+	var/obj/item/organ/genital/genital = get_organ_slot(ORGAN_SLOT_PENIS)
+	if(!genital)
+		return FALSE
+
+	switch(required_state)
+		if(REQUIRE_GENITAL_ANY)
+			return TRUE
+		if(REQUIRE_GENITAL_EXPOSED)
+			return genital.visibility_preference == GENITAL_ALWAYS_SHOW || is_bottomless()
+		if(REQUIRE_GENITAL_UNEXPOSED)
+			return genital.visibility_preference != GENITAL_ALWAYS_SHOW && !is_bottomless()
+		else
+			return TRUE
+
+/// Returns true if the human has a accessible balls for the parameter. Accepts any of the `REQUIRE_GENITAL_` defines.
+/mob/living/carbon/human/proc/has_balls(required_state = REQUIRE_GENITAL_ANY)
+	var/obj/item/organ/genital/genital = get_organ_slot(ORGAN_SLOT_TESTICLES)
+	if(!genital)
+		return FALSE
+
+	switch(required_state)
+		if(REQUIRE_GENITAL_ANY)
+			return TRUE
+		if(REQUIRE_GENITAL_EXPOSED)
+			return genital.visibility_preference == GENITAL_ALWAYS_SHOW || is_bottomless()
+		if(REQUIRE_GENITAL_UNEXPOSED)
+			return genital.visibility_preference != GENITAL_ALWAYS_SHOW && !is_bottomless()
+		else
+			return TRUE
+
+/// Returns true if the human has an accessible vagina for the parameter. Accepts any of the `REQUIRE_GENITAL_` defines.
+/mob/living/carbon/human/proc/has_vagina(required_state = REQUIRE_GENITAL_ANY)
+	var/obj/item/organ/genital/genital = get_organ_slot(ORGAN_SLOT_VAGINA)
+	if(!genital)
+		return FALSE
+
+	switch(required_state)
+		if(REQUIRE_GENITAL_ANY)
+			return TRUE
+		if(REQUIRE_GENITAL_EXPOSED)
+			return genital.visibility_preference == GENITAL_ALWAYS_SHOW || is_bottomless()
+		if(REQUIRE_GENITAL_UNEXPOSED)
+			return genital.visibility_preference != GENITAL_ALWAYS_SHOW && !is_bottomless()
+		else
+			return TRUE
+
+/// Returns true if the human has a accessible breasts for the parameter. Accepts any of the `REQUIRE_GENITAL_` defines.
+/mob/living/carbon/human/proc/has_breasts(required_state = REQUIRE_GENITAL_ANY)
+	var/obj/item/organ/genital/genital = get_organ_slot(ORGAN_SLOT_BREASTS)
+	if(!genital)
+		return FALSE
+
+	switch(required_state)
+		if(REQUIRE_GENITAL_ANY)
+			return TRUE
+		if(REQUIRE_GENITAL_EXPOSED)
+			return genital.visibility_preference == GENITAL_ALWAYS_SHOW || is_topless()
+		if(REQUIRE_GENITAL_UNEXPOSED)
+			return genital.visibility_preference != GENITAL_ALWAYS_SHOW && !is_topless()
+		else
+			return TRUE
+
+/// Returns true if the human has an accessible anus for the parameter. Accepts any of the `REQUIRE_GENITAL_` defines.
+/mob/living/carbon/human/proc/has_anus(required_state = REQUIRE_GENITAL_ANY)
+	if(issilicon(src))
+		return TRUE
+	var/obj/item/organ/genital/genital = get_organ_slot(ORGAN_SLOT_ANUS)
+	if(!genital)
+		return FALSE
+
+	switch(required_state)
+		if(REQUIRE_GENITAL_ANY)
+			return TRUE
+		if(REQUIRE_GENITAL_EXPOSED)
+			return genital.visibility_preference == GENITAL_ALWAYS_SHOW || is_bottomless()
+		if(REQUIRE_GENITAL_UNEXPOSED)
+			return genital.visibility_preference != GENITAL_ALWAYS_SHOW && !is_bottomless()
+		else
+			return TRUE
+*/ //SPLURT EDIT END
+
+/// Returns true if the human has a accessible feet for the parameter, returning the number of feet the human has if they do. Accepts any of the `REQUIRE_GENITAL_` defines.
+/mob/living/carbon/human/proc/has_arms(required_state = REQUIRE_GENITAL_ANY)
+	var/hand_count = 0
+	var/covered = 0
+	var/is_covered = FALSE
+	for(var/obj/item/bodypart/arm/left/left_arm in bodyparts)
+		hand_count++
+	for(var/obj/item/bodypart/arm/right/right_arm in bodyparts)
+		hand_count++
+	if(get_item_by_slot(ITEM_SLOT_HANDS))
+		var/obj/item/clothing/gloves/worn_gloves = get_item_by_slot(ITEM_SLOT_HANDS)
+		covered = worn_gloves.body_parts_covered
+	if(covered & HANDS)
+		is_covered = TRUE
+	switch(required_state)
+		if(REQUIRE_GENITAL_ANY)
+			return hand_count
+		if(REQUIRE_GENITAL_EXPOSED)
+			if(is_covered)
+				return FALSE
+			else
+				return hand_count
+		if(REQUIRE_GENITAL_UNEXPOSED)
+			if(!is_covered)
+				return FALSE
+			else
+				return hand_count
+		else
+			return hand_count
+
+/// Returns true if the human has a accessible feet for the parameter, returning the number of feet the human has if they do. Accepts any of the `REQUIRE_GENITAL_` defines.
+/mob/living/carbon/human/has_feet(required_state = REQUIRE_GENITAL_ANY) // SPLURT EDIT - INTERACTIONS - Now is a continuation of the same proc in modular_zzplurt\code\modules\mob\living\living_lewd.dm
+	var/feet_count = 0
+
+	for(var/obj/item/bodypart/leg/left/left_leg in bodyparts)
+		feet_count++
+	for(var/obj/item/bodypart/leg/right/right_leg in bodyparts)
+		feet_count++
+
+	switch(required_state)
+		if(REQUIRE_GENITAL_ANY)
+			return feet_count
+		if(REQUIRE_GENITAL_EXPOSED)
+			if(!is_barefoot())
+				return FALSE
+			else
+				return feet_count
+		if(REQUIRE_GENITAL_UNEXPOSED)
+			if(is_barefoot())
+				return FALSE
+			else
+				return feet_count
+		else
+			return feet_count
+
+/// Gets the number of feet the human has.
+/mob/living/carbon/human/get_num_feet() // SPLURT EDIT - INTERACTIONS - Now is a continuation of the same proc in modular_zzplurt\code\modules\mob\living\living_lewd.dm
+	return has_feet(REQUIRE_GENITAL_ANY)
+
+/// Returns true if the human has a accessible ears for the parameter. Accepts any of the `REQUIRE_GENITAL_` defines.
+/mob/living/carbon/human/proc/has_ears(required_state = REQUIRE_GENITAL_ANY)
+	var/obj/item/organ/checked_organ = get_organ_slot(ORGAN_SLOT_EARS)
+	if(!checked_organ)
+		return FALSE
+
+	switch(required_state)
+		if(REQUIRE_GENITAL_ANY)
+			return TRUE
+		if(REQUIRE_GENITAL_EXPOSED)
+			return !get_item_by_slot(ITEM_SLOT_EARS_LEFT) // SPLURT EDIT - Extra Inventory
+		if(REQUIRE_GENITAL_UNEXPOSED)
+			return get_item_by_slot(ITEM_SLOT_EARS_LEFT) // SPLURT EDIT - Extra Inventory
+		else
+			return TRUE
+
+/// Returns true if the human has accessible eyes for the parameter. Accepts any of the `REQUIRE_GENITAL_` defines.
+/mob/living/carbon/human/proc/has_eyes(required_state = REQUIRE_GENITAL_ANY)
+	var/obj/item/organ/checked_organ = get_organ_slot(ORGAN_SLOT_EYES)
+	if(!checked_organ)
+		return FALSE
+
+	switch(required_state)
+		if(REQUIRE_GENITAL_ANY)
+			return TRUE
+		if(REQUIRE_GENITAL_EXPOSED)
+			return !get_item_by_slot(ITEM_SLOT_EYES)
+		if(REQUIRE_GENITAL_UNEXPOSED)
+			return get_item_by_slot(ITEM_SLOT_EYES)
+		else
+			return TRUE
+
+/// Returns true if the human has accessible tail for the parameter. Accepts any of the `REQUIRE_GENITAL_` defines.
+/mob/living/carbon/human/proc/has_tail(required_state = REQUIRE_GENITAL_ANY)
+	var/obj/item/organ/checked_organ = get_organ_slot(ORGAN_SLOT_TAIL)
+	if(!checked_organ)
+		return FALSE
+
+	switch(required_state)
+		if(REQUIRE_GENITAL_ANY)
+			return TRUE
+		if(REQUIRE_GENITAL_EXPOSED)
+			return !get_item_by_slot(ORGAN_SLOT_TAIL)
+		if(REQUIRE_GENITAL_UNEXPOSED)
+			return get_item_by_slot(ORGAN_SLOT_TAIL)
+		else
+			return TRUE
+
+/*
+*	This code needed for changing character's gender by chems
+*/
+
+/// Sets the gender of the human, respecting prefs unless it's forced. Do not force in non-admin operations.
+/mob/living/carbon/human/proc/set_gender(ngender = NEUTER, silent = FALSE, update_icon = TRUE, forced = FALSE)
+	var/bender = gender != ngender
+	if(!forced || !dna || !bender)
+		return FALSE
+
+	if(ngender == MALE || ngender == FEMALE)
+		dna.features["body_model"] = ngender
+		if(!silent)
+			var/adj = ngender == MALE ? "masculine" : "feminine"
+			visible_message(span_boldnotice("[src] suddenly looks more [adj]!"), span_boldwarning("You suddenly feel more [adj]!"))
+	else if(ngender == NEUTER)
+		dna.features["body_model"] = MALE
+	gender = ngender
+	if(update_icon)
+		update_body()
+
+/*
+*	ICON UPDATING EXTENTION
+*/
+
+/// Updating vagina slot
+/mob/living/carbon/human/proc/update_inv_vagina()
+	return
+
+/// Updating anus slot
+/mob/living/carbon/human/proc/update_inv_anus()
+	return
+
+/// Updating nipples slot
+/mob/living/carbon/human/proc/update_inv_nipples()
+	return
+
+/// Updating penis slot
+/mob/living/carbon/human/proc/update_inv_penis()
+	return
+
+/// Helper proc for calling all the lewd slot update_inv_ procs.
+/mob/living/carbon/human/proc/update_inv_lewd()
+	update_inv_vagina()
+	update_inv_anus()
+	update_inv_nipples()
+	update_inv_penis()
+
+/*
+*	MISC LOGIC
+*/
+
+/// Checks if the human is wearing a condom, and also hasn't broken it.
+/mob/living/carbon/human/is_wearing_condom() // SPLURT EDIT - INTERACTIONS - Now is a continuation of the same proc in modular_zzplurt\code\modules\mob\living\living_lewd.dm
+	return FALSE
+
+// For handling things that don't already have handcuff handlers.
+/mob/living/carbon/human/set_handcuffed(new_value)
+	if(wear_suit && istype(wear_suit, /obj/item/clothing/suit/straight_jacket/kinky_sleepbag))
+		return FALSE
+	..()
+
+/// Checks if the tail is exposed.
+/obj/item/organ/tail/proc/is_exposed()
+	return TRUE // your tail is always exposed, dummy! why are you checking this

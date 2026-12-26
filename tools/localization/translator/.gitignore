@@ -1,0 +1,9 @@
+/.venv/
+/model/
+/progress.sqlite3*
+/drafts.json
+/uk.json
+/catalog.json
+/dictionary.json
+/*.tar.gz
+/*.part

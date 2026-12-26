@@ -1,0 +1,1183 @@
+//MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
+"aM" = (
+/obj/structure/flora/tree/dead,
+/turf/closed/indestructible/rock/snow,
+/area/misc/condo)
+"by" = (
+/obj/effect/turf_decal/siding/wood/corner,
+/obj/effect/turf_decal/siding/wood/corner{
+	dir = 4
+	},
+/turf/open/floor/wood,
+/area/misc/condo)
+"bV" = (
+/obj/structure/chair/pew,
+/obj/machinery/light/floor{
+	light_color = "#f27d0c";
+	color = "FFB43A"
+	},
+/turf/open/floor/fake_snow/safe,
+/area/misc/condo)
+"cc" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 1
+	},
+/obj/structure/chair/sofa/left/brown,
+/turf/open/floor/carpet/royalblack,
+/area/misc/condo)
+"cd" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 4
+	},
+/obj/machinery/light/small{
+	dir = 4
+	},
+/turf/open/floor/wood,
+/area/misc/condo)
+"cq" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 1
+	},
+/obj/structure/dresser,
+/turf/open/floor/carpet/royalblue,
+/area/misc/condo)
+"cC" = (
+/obj/structure/closet/crate/bin{
+	pixel_x = -6
+	},
+/obj/machinery/light{
+	dir = 8
+	},
+/turf/open/floor/iron/kitchen,
+/area/misc/condo)
+"dq" = (
+/obj/structure/bonfire,
+/turf/open/floor/fake_snow/safe,
+/area/misc/condo)
+"dU" = (
+/obj/structure/flora/grass/green,
+/obj/machinery/light/small,
+/turf/open/floor/fake_snow/safe,
+/area/misc/condo)
+"et" = (
+/obj/machinery/vending/games{
+	shut_up = 1
+	},
+/turf/closed/indestructible/wood,
+/area/misc/condo)
+"ex" = (
+/obj/structure/chair/pew,
+/obj/effect/turf_decal/siding/wood{
+	dir = 1
+	},
+/obj/machinery/light{
+	dir = 1
+	},
+/turf/open/floor/wood,
+/area/misc/condo)
+"eB" = (
+/obj/effect/turf_decal/siding/wood/corner{
+	dir = 1
+	},
+/turf/open/floor/wood,
+/area/misc/condo)
+"gK" = (
+/obj/structure/sink/directional/west{
+	pixel_x = 13
+	},
+/obj/structure/mirror/directional/east,
+/turf/open/floor/iron/white/small,
+/area/misc/condo)
+"hm" = (
+/obj/structure/table/reinforced,
+/obj/machinery/reagentgrinder{
+	pixel_y = 8
+	},
+/turf/open/floor/iron/kitchen,
+/area/misc/condo)
+"hO" = (
+/obj/structure/bookcase/random/nonfiction,
+/turf/closed/indestructible/wood,
+/area/misc/condo)
+"if" = (
+/turf/open/floor/wood,
+/area/misc/condo)
+"ir" = (
+/obj/structure/flora/grass/brown,
+/turf/open/misc/asteroid/snow,
+/area/misc/condo)
+"it" = (
+/obj/structure/flora/grass/brown,
+/turf/open/floor/fake_snow/safe,
+/area/misc/condo)
+"iy" = (
+/obj/structure/chair/pew/left,
+/obj/effect/turf_decal/siding/wood{
+	dir = 1
+	},
+/turf/open/floor/wood,
+/area/misc/condo)
+"jb" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 8
+	},
+/turf/open/floor/wood,
+/area/misc/condo)
+"jI" = (
+/obj/effect/turf_decal/siding/wood/corner{
+	dir = 8
+	},
+/obj/effect/turf_decal/siding/wood/corner,
+/turf/open/floor/carpet/royalblue,
+/area/misc/condo)
+"jL" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 9
+	},
+/turf/open/floor/wood,
+/area/misc/condo)
+"kk" = (
+/obj/structure/fans/tiny/invisible,
+/obj/effect/turf_decal/siding/wood/end{
+	dir = 4
+	},
+/obj/structure/mineral_door/wood,
+/turf/open/floor/wood,
+/area/misc/condo)
+"kw" = (
+/obj/structure/chair/pew/left,
+/turf/open/floor/fake_snow/safe,
+/area/misc/condo)
+"lu" = (
+/turf/open/floor/iron/kitchen,
+/area/misc/condo)
+"lD" = (
+/obj/structure/bookcase/random/fiction,
+/turf/closed/indestructible/wood,
+/area/misc/condo)
+"lZ" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 1
+	},
+/turf/open/floor/wood,
+/area/misc/condo)
+"mM" = (
+/obj/machinery/vending/coffee{
+	shut_up = 1
+	},
+/turf/closed/indestructible/wood,
+/area/misc/condo)
+"mS" = (
+/obj/structure/chair/pew/left{
+	dir = 4
+	},
+/obj/effect/turf_decal/siding/wood{
+	dir = 8
+	},
+/turf/open/floor/wood,
+/area/misc/condo)
+"ni" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 4
+	},
+/obj/machinery/light{
+	dir = 4
+	},
+/turf/open/floor/wood,
+/area/misc/condo)
+"nq" = (
+/obj/structure/sink/kitchen/directional/east,
+/turf/open/floor/iron/kitchen,
+/area/misc/condo)
+"nE" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 10
+	},
+/obj/machinery/vending/cigarette{
+	shut_up = 1
+	},
+/turf/open/floor/carpet,
+/area/misc/condo)
+"nP" = (
+/obj/machinery/vending/dinnerware{
+	contraband = list(/obj/item/kitchen/rollingpin=2,/obj/item/kitchen/knife/butcher=2,/obj/item/reagent_containers/food/condiment/flour=4);
+	shut_up = 1
+	},
+/turf/closed/indestructible/wood,
+/area/misc/condo)
+"nY" = (
+/obj/structure/window/reinforced/tinted,
+/obj/item/soap/deluxe,
+/obj/machinery/shower/directional/east,
+/turf/open/floor/iron/white/small,
+/area/misc/condo)
+"ol" = (
+/obj/structure/window/reinforced,
+/obj/structure/table/wood,
+/obj/structure/curtain/cloth/fancy,
+/turf/open/floor/wood,
+/area/misc/condo)
+"oy" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 5
+	},
+/turf/open/floor/carpet/royalblack,
+/area/misc/condo)
+"oI" = (
+/obj/effect/turf_decal/siding/wood,
+/obj/structure/chair/sofa/right/brown{
+	dir = 1
+	},
+/turf/open/floor/carpet/royalblack,
+/area/misc/condo)
+"oQ" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 6
+	},
+/obj/structure/bed/double,
+/turf/open/floor/carpet/royalblue,
+/area/misc/condo)
+"pv" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 10
+	},
+/obj/structure/closet/cabinet,
+/obj/item/clothing/shoes/winterboots{
+	pixel_x = 2;
+	pixel_y = -2
+	},
+/obj/item/clothing/shoes/winterboots{
+	pixel_x = 2;
+	pixel_y = -2
+	},
+/obj/item/clothing/suit/hooded/wintercoat,
+/obj/item/clothing/suit/hooded/wintercoat,
+/turf/open/floor/wood,
+/area/misc/condo)
+"pD" = (
+/obj/structure/chair/pew/right,
+/turf/open/floor/fake_snow/safe,
+/area/misc/condo)
+"qe" = (
+/turf/closed/indestructible/rock/snow,
+/area/misc/condo)
+"qA" = (
+/obj/structure/chair/wood{
+	dir = 1
+	},
+/turf/open/floor/fake_snow/safe,
+/area/misc/condo)
+"qR" = (
+/obj/structure/chair/wood{
+	dir = 8
+	},
+/turf/open/floor/fake_snow/safe,
+/area/misc/condo)
+"rf" = (
+/turf/open/floor/plating/snowed/smoothed{
+	planetary_atmos = 0
+	},
+/area/misc/condo)
+"rz" = (
+/obj/effect/turf_decal/siding/wood/corner{
+	dir = 4
+	},
+/obj/effect/turf_decal/siding/wood/corner,
+/turf/open/floor/wood,
+/area/misc/condo)
+"rZ" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 5
+	},
+/obj/machinery/jukebox/no_access,
+/turf/open/floor/wood,
+/area/misc/condo)
+"sp" = (
+/turf/closed/indestructible/hoteldoor{
+	icon_state = "door_closed";
+	icon = 'icons/obj/doors/puzzledoor/default.dmi'
+	},
+/area/misc/condo)
+"sv" = (
+/turf/closed/indestructible/wood,
+/area/misc/condo)
+"sA" = (
+/obj/structure/flora/grass/green,
+/turf/open/floor/fake_snow/safe,
+/area/misc/condo)
+"sF" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 6
+	},
+/obj/machinery/light/small{
+	dir = 4
+	},
+/turf/open/floor/carpet,
+/area/misc/condo)
+"sS" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 4
+	},
+/obj/machinery/light/small{
+	dir = 4;
+	pixel_y = 17
+	},
+/obj/machinery/light_switch/directional/east,
+/turf/open/floor/wood,
+/area/misc/condo)
+"ti" = (
+/obj/structure/flora/grass/both,
+/obj/machinery/light/small{
+	brightness = 3;
+	dir = 8
+	},
+/turf/open/floor/fake_snow/safe,
+/area/misc/condo)
+"tS" = (
+/obj/structure/window/reinforced,
+/obj/structure/table/wood,
+/obj/item/flashlight/lamp/green,
+/obj/structure/curtain/cloth/fancy,
+/turf/open/floor/wood,
+/area/misc/condo)
+"ux" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 4
+	},
+/obj/structure/fireplace{
+	dir = 8
+	},
+/turf/open/floor/wood,
+/area/misc/condo)
+"uU" = (
+/obj/effect/turf_decal/siding/wood,
+/turf/open/floor/wood,
+/area/misc/condo)
+"ve" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 10
+	},
+/obj/structure/closet/cabinet,
+/obj/item/clothing/shoes/sandal,
+/obj/item/clothing/shoes/sandal,
+/obj/item/clothing/under/costume/skyrat/bathrobe,
+/turf/open/floor/carpet/royalblue,
+/area/misc/condo)
+"wC" = (
+/obj/structure/chair/pew/right{
+	dir = 4
+	},
+/obj/effect/turf_decal/siding/wood{
+	dir = 8
+	},
+/turf/open/floor/wood,
+/area/misc/condo)
+"yC" = (
+/obj/structure/flora/grass/both,
+/turf/open/floor/fake_snow/safe,
+/area/misc/condo)
+"yH" = (
+/turf/open/space/bluespace,
+/area/misc/condo)
+"zh" = (
+/obj/effect/turf_decal/siding/wood,
+/obj/effect/turf_decal/siding/wood{
+	dir = 1
+	},
+/obj/structure/mineral_door/wood,
+/turf/open/floor/wood,
+/area/misc/condo)
+"zp" = (
+/obj/structure/fans/tiny/invisible,
+/obj/effect/turf_decal/siding/wood/end{
+	dir = 1
+	},
+/obj/structure/mineral_door/wood,
+/turf/open/floor/wood,
+/area/misc/condo)
+"zE" = (
+/obj/structure/table/wood,
+/obj/effect/turf_decal/siding/wood{
+	dir = 5
+	},
+/turf/open/floor/wood,
+/area/misc/condo)
+"zT" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 4
+	},
+/obj/effect/turf_decal/siding/wood/corner{
+	dir = 1
+	},
+/turf/open/floor/wood,
+/area/misc/condo)
+"Ab" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 9
+	},
+/obj/machinery/computer{
+	dir = 4;
+	pixel_x = -3
+	},
+/turf/open/floor/carpet/royalblue,
+/area/misc/condo)
+"Ad" = (
+/obj/structure/chair/wood{
+	dir = 4
+	},
+/turf/open/floor/plating/snowed/smoothed{
+	planetary_atmos = 0
+	},
+/area/misc/condo)
+"Aq" = (
+/obj/effect/turf_decal/siding/wood/corner{
+	dir = 1
+	},
+/obj/effect/turf_decal/siding/wood/corner{
+	dir = 8
+	},
+/turf/open/floor/carpet,
+/area/misc/condo)
+"BZ" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 9
+	},
+/obj/structure/chair/sofa/corner/brown{
+	dir = 4
+	},
+/turf/open/floor/carpet/royalblack,
+/area/misc/condo)
+"Cx" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 1
+	},
+/obj/item/kirbyplants/random,
+/turf/open/floor/carpet/royalblue,
+/area/misc/condo)
+"CF" = (
+/obj/structure/toilet{
+	dir = 4
+	},
+/turf/open/floor/iron/white/small,
+/area/misc/condo)
+"Dx" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 5
+	},
+/obj/structure/table/wood,
+/obj/item/flashlight/lamp/green{
+	pixel_x = 5;
+	pixel_y = 14
+	},
+/obj/item/choice_beacon/box/plushie,
+/turf/open/floor/carpet/royalblue,
+/area/misc/condo)
+"El" = (
+/obj/structure/closet/crate/freezer,
+/obj/effect/turf_decal/siding/wood{
+	dir = 6
+	},
+/turf/open/floor/wood,
+/area/misc/condo)
+"EJ" = (
+/obj/structure/chair/wood,
+/turf/open/floor/fake_snow/safe,
+/area/misc/condo)
+"ET" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 8
+	},
+/obj/structure/closet/cabinet,
+/turf/open/floor/wood,
+/area/misc/condo)
+"FL" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 1
+	},
+/obj/machinery/light_switch/directional/north,
+/turf/open/floor/wood,
+/area/misc/condo)
+"FV" = (
+/obj/structure/table/wood/fancy,
+/obj/effect/spawner/random/entertainment/lighter,
+/turf/open/floor/carpet/royalblack,
+/area/misc/condo)
+"GA" = (
+/obj/machinery/light/small{
+	dir = 4
+	},
+/turf/open/floor/iron/white/small,
+/area/misc/condo)
+"GE" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 1
+	},
+/obj/machinery/light{
+	dir = 1
+	},
+/obj/structure/sign/poster/official/the_owl/directional/north,
+/turf/open/floor/wood,
+/area/misc/condo)
+"Hj" = (
+/obj/effect/turf_decal/siding/wood/corner,
+/obj/effect/turf_decal/siding/wood/corner{
+	dir = 8
+	},
+/turf/open/floor/carpet/royalblue,
+/area/misc/condo)
+"HK" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 5
+	},
+/obj/machinery/light/small{
+	dir = 4
+	},
+/obj/machinery/room_controller/directional/north,
+/turf/open/floor/carpet,
+/area/misc/condo)
+"Ic" = (
+/obj/structure/table/wood,
+/obj/effect/turf_decal/siding/wood{
+	dir = 10
+	},
+/obj/item/instrument/guitar,
+/turf/open/floor/wood,
+/area/misc/condo)
+"Ij" = (
+/obj/structure/mineral_door/paperframe,
+/turf/open/floor/iron/white/small,
+/area/misc/condo)
+"IC" = (
+/obj/structure/bookcase/random/reference,
+/turf/closed/indestructible/wood,
+/area/misc/condo)
+"IF" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 4
+	},
+/obj/machinery/light_switch/directional/east,
+/turf/open/floor/wood,
+/area/misc/condo)
+"IR" = (
+/obj/structure/fans/tiny/invisible,
+/obj/effect/turf_decal/siding/wood,
+/obj/effect/turf_decal/siding/wood{
+	dir = 1
+	},
+/obj/structure/mineral_door/wood,
+/turf/open/floor/wood,
+/area/misc/condo)
+"Jq" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 6
+	},
+/obj/structure/closet/cabinet,
+/obj/item/clothing/shoes/winterboots{
+	pixel_x = 2;
+	pixel_y = -2
+	},
+/obj/item/clothing/shoes/winterboots{
+	pixel_x = 2;
+	pixel_y = -2
+	},
+/obj/item/clothing/suit/hooded/wintercoat,
+/obj/item/clothing/suit/hooded/wintercoat,
+/turf/open/floor/wood,
+/area/misc/condo)
+"JD" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 8
+	},
+/obj/effect/turf_decal/siding/wood/corner{
+	dir = 4
+	},
+/turf/open/floor/wood,
+/area/misc/condo)
+"JS" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 6
+	},
+/turf/open/floor/carpet/royalblack,
+/area/misc/condo)
+"Km" = (
+/turf/open/floor/fake_snow/safe,
+/area/misc/condo)
+"KF" = (
+/obj/structure/table/reinforced,
+/turf/open/floor/iron/kitchen,
+/area/misc/condo)
+"Lf" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 8
+	},
+/obj/effect/turf_decal/siding/wood{
+	dir = 4
+	},
+/obj/structure/mineral_door/wood,
+/turf/open/floor/wood,
+/area/misc/condo)
+"Lm" = (
+/obj/structure/flora/grass/brown,
+/obj/machinery/light/small{
+	brightness = 3;
+	dir = 8
+	},
+/obj/machinery/light/small,
+/turf/open/floor/fake_snow/safe,
+/area/misc/condo)
+"Lo" = (
+/obj/effect/turf_decal/siding/wood,
+/turf/open/floor/carpet/royalblue,
+/area/misc/condo)
+"LS" = (
+/obj/effect/turf_decal/siding/wood/corner{
+	dir = 4
+	},
+/obj/effect/turf_decal/siding/wood/corner,
+/turf/open/floor/carpet,
+/area/misc/condo)
+"Mq" = (
+/obj/structure/table/wood,
+/obj/effect/turf_decal/siding/wood{
+	dir = 6
+	},
+/obj/structure/towel_bin,
+/turf/open/floor/wood,
+/area/misc/condo)
+"Mr" = (
+/obj/machinery/vending/boozeomat,
+/turf/closed/indestructible/wood,
+/area/misc/condo)
+"NQ" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 10
+	},
+/obj/structure/chair/sofa/corner/brown{
+	dir = 1
+	},
+/turf/open/floor/carpet/royalblack,
+/area/misc/condo)
+"NV" = (
+/obj/structure/table/reinforced,
+/obj/effect/spawner/random/food_or_drink/three_course_meal,
+/turf/open/floor/iron/kitchen,
+/area/misc/condo)
+"OB" = (
+/obj/machinery/telecomms/relay/preset/auto,
+/turf/open/floor/catwalk_floor,
+/area/misc/condo)
+"OZ" = (
+/obj/machinery/light/small{
+	dir = 1
+	},
+/turf/open/floor/fake_snow/safe,
+/area/misc/condo)
+"Ps" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 1
+	},
+/turf/open/floor/carpet/royalblue,
+/area/misc/condo)
+"PY" = (
+/obj/structure/sauna_oven,
+/obj/effect/turf_decal/siding/wood{
+	dir = 10
+	},
+/turf/open/floor/wood,
+/area/misc/condo)
+"Qb" = (
+/turf/open/misc/asteroid/snow,
+/area/misc/condo)
+"QI" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 5
+	},
+/obj/structure/table/wood,
+/obj/item/shovel,
+/obj/machinery/light/floor{
+	light_color = "#f27d0c";
+	color = "FFB43A"
+	},
+/obj/item/wrench{
+	pixel_x = 6
+	},
+/obj/item/flashlight/lantern{
+	icon_state = "lantern-on";
+	pixel_x = -8;
+	pixel_y = 13
+	},
+/turf/open/floor/wood,
+/area/misc/condo)
+"Rj" = (
+/obj/effect/turf_decal/siding/wood/corner{
+	dir = 1
+	},
+/obj/effect/turf_decal/siding/wood/corner{
+	dir = 8
+	},
+/turf/open/floor/wood,
+/area/misc/condo)
+"RA" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 9
+	},
+/turf/open/floor/wood,
+/area/misc/condo)
+"RE" = (
+/obj/effect/turf_decal/siding/wood/corner{
+	dir = 8
+	},
+/obj/effect/turf_decal/siding/wood/corner{
+	dir = 1
+	},
+/turf/open/floor/wood,
+/area/misc/condo)
+"Sa" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 8
+	},
+/obj/structure/chair/sofa/middle/brown{
+	dir = 4
+	},
+/turf/open/floor/carpet/royalblack,
+/area/misc/condo)
+"Sc" = (
+/obj/structure/reagent_dispensers/watertank,
+/obj/effect/turf_decal/siding/wood{
+	dir = 9
+	},
+/turf/open/floor/wood,
+/area/misc/condo)
+"Sn" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 9
+	},
+/obj/structure/table/wood,
+/obj/structure/reagent_dispensers/beerkeg,
+/turf/open/floor/carpet,
+/area/misc/condo)
+"SO" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 4
+	},
+/turf/open/floor/carpet/royalblack,
+/area/misc/condo)
+"Ta" = (
+/obj/structure/closet/crate/wooden,
+/obj/item/stack/sheet/mineral/wood/fifty,
+/obj/effect/turf_decal/siding/wood{
+	dir = 4
+	},
+/obj/item/reagent_containers/cup/bucket,
+/turf/open/floor/wood,
+/area/misc/condo)
+"Tl" = (
+/obj/structure/flora/tree/pine,
+/turf/open/floor/fake_snow/safe,
+/area/misc/condo)
+"TO" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 6
+	},
+/obj/structure/closet/crate/wooden,
+/obj/item/stack/sheet/mineral/wood/fifty,
+/turf/open/floor/wood,
+/area/misc/condo)
+"Um" = (
+/obj/structure/chair/pew/right,
+/obj/effect/turf_decal/siding/wood{
+	dir = 1
+	},
+/turf/open/floor/wood,
+/area/misc/condo)
+"UH" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 8
+	},
+/obj/effect/turf_decal/siding/wood/corner,
+/turf/open/floor/wood,
+/area/misc/condo)
+"VS" = (
+/obj/structure/flora/tree/pine,
+/turf/closed/indestructible/rock/snow,
+/area/misc/condo)
+"Wa" = (
+/obj/structure/flora/grass/green,
+/obj/machinery/light/small{
+	dir = 1
+	},
+/turf/open/floor/fake_snow/safe,
+/area/misc/condo)
+"Yq" = (
+/obj/effect/turf_decal/siding/wood,
+/obj/machinery/light,
+/turf/open/floor/wood,
+/area/misc/condo)
+"YG" = (
+/obj/structure/table/reinforced,
+/obj/machinery/microwave{
+	pixel_y = 6
+	},
+/turf/open/floor/iron/kitchen,
+/area/misc/condo)
+
+(1,1,1) = {"
+yH
+yH
+yH
+yH
+yH
+yH
+yH
+yH
+yH
+yH
+yH
+yH
+yH
+yH
+yH
+yH
+yH
+yH
+"}
+(2,1,1) = {"
+yH
+sv
+sv
+sv
+sv
+sv
+sv
+sv
+sv
+sp
+sv
+sv
+sv
+sv
+sv
+sv
+sv
+yH
+"}
+(3,1,1) = {"
+yH
+sv
+Ab
+ve
+sv
+nY
+CF
+sv
+Sn
+Aq
+nE
+sv
+Sc
+wC
+mS
+PY
+sv
+yH
+"}
+(4,1,1) = {"
+yH
+sv
+Ps
+jI
+Ij
+GA
+gK
+sv
+HK
+LS
+sF
+sv
+iy
+if
+if
+uU
+sv
+yH
+"}
+(5,1,1) = {"
+yH
+sv
+Cx
+Lo
+sv
+sv
+sv
+sv
+sv
+zh
+sv
+sv
+ex
+if
+if
+Yq
+sv
+yH
+"}
+(6,1,1) = {"
+yH
+sv
+cq
+Hj
+Lf
+JD
+UH
+Lf
+JD
+RE
+pv
+sv
+Um
+if
+if
+uU
+sv
+yH
+"}
+(7,1,1) = {"
+yH
+sv
+Dx
+oQ
+sv
+GE
+uU
+sv
+QI
+by
+Jq
+sv
+zE
+Ta
+rz
+El
+sv
+yH
+"}
+(8,1,1) = {"
+yH
+sv
+sv
+sv
+sv
+FL
+uU
+sv
+sv
+kk
+sv
+sv
+sv
+sv
+IR
+sv
+sv
+yH
+"}
+(9,1,1) = {"
+yH
+nP
+nq
+cC
+YG
+lZ
+uU
+sv
+ti
+rf
+Lm
+sv
+RA
+ET
+Rj
+Ic
+sv
+yH
+"}
+(10,1,1) = {"
+yH
+Mr
+lu
+lu
+KF
+lZ
+Yq
+sv
+OZ
+rf
+rf
+zp
+zT
+IF
+ni
+Mq
+sv
+yH
+"}
+(11,1,1) = {"
+yH
+mM
+lu
+hm
+NV
+lZ
+uU
+tS
+kw
+rf
+dU
+sv
+sv
+sv
+sv
+sv
+sv
+yH
+"}
+(12,1,1) = {"
+yH
+lD
+jL
+jb
+jb
+eB
+uU
+ol
+bV
+rf
+Km
+it
+sA
+Km
+yC
+Km
+VS
+yH
+"}
+(13,1,1) = {"
+yH
+hO
+lZ
+BZ
+Sa
+NQ
+uU
+ol
+pD
+rf
+rf
+rf
+rf
+rf
+Km
+Km
+qe
+yH
+"}
+(14,1,1) = {"
+yH
+IC
+lZ
+cc
+FV
+oI
+Yq
+sv
+Wa
+Km
+sA
+yC
+Ad
+sA
+Km
+Km
+VS
+yH
+"}
+(15,1,1) = {"
+yH
+et
+lZ
+oy
+SO
+JS
+uU
+sv
+Km
+Tl
+Km
+EJ
+dq
+qA
+it
+Qb
+aM
+yH
+"}
+(16,1,1) = {"
+yH
+sv
+rZ
+cd
+ux
+sS
+TO
+sv
+Km
+ir
+yC
+it
+qR
+Km
+Km
+VS
+qe
+yH
+"}
+(17,1,1) = {"
+yH
+sv
+sv
+sv
+sv
+sv
+sv
+sv
+qe
+VS
+qe
+aM
+qe
+qe
+VS
+qe
+OB
+yH
+"}
+(18,1,1) = {"
+yH
+yH
+yH
+yH
+yH
+yH
+yH
+yH
+yH
+yH
+yH
+yH
+yH
+yH
+yH
+yH
+yH
+yH
+"}

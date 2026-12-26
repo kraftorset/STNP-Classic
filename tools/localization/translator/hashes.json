@@ -1,0 +1,7 @@
+{
+  "config.json": "ce02c0c0d02f285d2ff34c80b0867ccb5c4a3b250a275e6d1d2884f5499a6e46",
+  "model.bin": "f574f5a2c6a816832c526e799464616a3da94885808c1b4d65b4d9564fdb40a8",
+  "shared_vocabulary.json": "d584fec9ad0a0cc9ab1def128215f314fe6681620885e6fb3a99a812c3ba2cd4",
+  "source.spm": "4dc9157e60a15b157c2f3d5f892379b03aed111c9fe8ac7cecba5f2aa56379ef",
+  "target.spm": "7abd810b2df512e6fe177f8732f6a0b3107614c84cc52aba20d805b4cb0d7b6b"
+}

@@ -1,0 +1,1832 @@
+[
+  {
+    "id": 1,
+    "control": false,
+    "admin": false,
+    "en": "maptext"
+  },
+  {
+    "id": 2,
+    "control": false,
+    "admin": false,
+    "en": "9x17mm Hollow-Point MP-S5 Magazine (Very Lethal)"
+  },
+  {
+    "id": 3,
+    "control": false,
+    "admin": false,
+    "en": "Your {#0} interferes with {#1}!"
+  },
+  {
+    "id": 4,
+    "control": false,
+    "admin": false,
+    "en": "A black laced parsol, how intricate."
+  },
+  {
+    "id": 5,
+    "control": false,
+    "admin": false,
+    "en": "It's building {#0} {#1}."
+  },
+  {
+    "id": 6,
+    "control": false,
+    "admin": false,
+    "en": "Spawns one random mining loot from the demonic list."
+  },
+  {
+    "id": 7,
+    "control": false,
+    "admin": false,
+    "en": "cabbage"
+  },
+  {
+    "id": 8,
+    "control": false,
+    "admin": false,
+    "en": "Joestar"
+  },
+  {
+    "id": 9,
+    "control": false,
+    "admin": false,
+    "en": "Decorate in style, contains 60 tiles of carpeting in two styles. White and Black."
+  },
+  {
+    "id": 10,
+    "control": false,
+    "admin": false,
+    "en": "cleared text"
+  },
+  {
+    "id": 11,
+    "control": false,
+    "admin": false,
+    "en": "Rainbow Jumpskirt"
+  },
+  {
+    "id": 12,
+    "control": false,
+    "admin": false,
+    "en": "lockbox of mindshield implants"
+  },
+  {
+    "id": 13,
+    "control": false,
+    "admin": true,
+    "en": "{#0} created an explosion ({#1},{#2},{#3},{#4}) at {#5}"
+  },
+  {
+    "id": 14,
+    "control": false,
+    "admin": false,
+    "en": "launch interrupted!"
+  },
+  {
+    "id": 15,
+    "control": false,
+    "admin": false,
+    "en": "Allows you to cast a spell as if you were a wizard."
+  },
+  {
+    "id": 16,
+    "control": false,
+    "admin": false,
+    "en": "anti-noblium tank gas sensor"
+  },
+  {
+    "id": 17,
+    "control": false,
+    "admin": false,
+    "en": "panel {#0}"
+  },
+  {
+    "id": 18,
+    "control": false,
+    "admin": false,
+    "en": "{#0} tiles"
+  },
+  {
+    "id": 19,
+    "control": false,
+    "admin": false,
+    "en": "Makeshift Bandage"
+  },
+  {
+    "id": 20,
+    "control": false,
+    "admin": false,
+    "en": "ERROR: Unable to locate auxiliary base controller!"
+  },
+  {
+    "id": 21,
+    "control": false,
+    "admin": false,
+    "en": "Ask your CMO if mind magnification is right for you."
+  },
+  {
+    "id": 22,
+    "control": false,
+    "admin": false,
+    "en": "You add {#0} sheets to {#1} {#2}."
+  },
+  {
+    "id": 23,
+    "control": false,
+    "admin": false,
+    "en": "bee movie"
+  },
+  {
+    "id": 24,
+    "control": false,
+    "admin": false,
+    "en": "GCAT"
+  },
+  {
+    "id": 25,
+    "control": false,
+    "admin": false,
+    "en": "Developed by Syndicate monkeys, for syndicate Monkeys. Despite the name, this weapon resembles an Uzi significantly more than a MAC-10. Uses 9mm rounds. There's a label on the other side of the gun that says {#0}Do what comes natural.{#1}"
+  },
+  {
+    "id": 26,
+    "control": false,
+    "admin": false,
+    "en": "An egg! It looks weird..."
+  },
+  {
+    "id": 27,
+    "control": false,
+    "admin": false,
+    "en": "You cannot promote a child right now!"
+  },
+  {
+    "id": 28,
+    "control": false,
+    "admin": false,
+    "en": "nitrium filter"
+  },
+  {
+    "id": 29,
+    "control": false,
+    "admin": false,
+    "en": "Fire rains from the sky!"
+  },
+  {
+    "id": 30,
+    "control": false,
+    "admin": false,
+    "en": "A nanite harvester that processes chemicals and distributes them to the nanite swarm."
+  },
+  {
+    "id": 31,
+    "control": false,
+    "admin": false,
+    "en": "{#0} splits and unfurls into a baby Watcher!"
+  },
+  {
+    "id": 32,
+    "control": false,
+    "admin": false,
+    "en": "bio hood"
+  },
+  {
+    "id": 33,
+    "control": false,
+    "admin": false,
+    "en": "Drone Shell Created"
+  },
+  {
+    "id": 34,
+    "control": false,
+    "admin": false,
+    "en": "Delta Station Research and Development"
+  },
+  {
+    "id": 35,
+    "control": false,
+    "admin": false,
+    "en": "A pretty sad looking emperor roll, if you can even call it that; it seems caviar wasn't in the budget."
+  },
+  {
+    "id": 36,
+    "control": false,
+    "admin": false,
+    "en": "Freon"
+  },
+  {
+    "id": 37,
+    "control": false,
+    "admin": false,
+    "en": "Cybersun"
+  },
+  {
+    "id": 38,
+    "control": false,
+    "admin": false,
+    "en": "Forced Lust Mutation Liquid"
+  },
+  {
+    "id": 39,
+    "control": false,
+    "admin": false,
+    "en": "You fire a blood bolt at {#0}!"
+  },
+  {
+    "id": 40,
+    "control": false,
+    "admin": false,
+    "en": "controls are unresponsive!"
+  },
+  {
+    "id": 41,
+    "control": false,
+    "admin": false,
+    "en": "CNS jumpstarter"
+  },
+  {
+    "id": 42,
+    "control": false,
+    "admin": false,
+    "en": "Sadako"
+  },
+  {
+    "id": 43,
+    "control": false,
+    "admin": false,
+    "en": "tube"
+  },
+  {
+    "id": 44,
+    "control": false,
+    "admin": false,
+    "en": "{#0} angers the plushie! Oh god, it's locking a Bluespace Artillery strike onto {#1}! It looks like {#2} trying to kill {#3}self!"
+  },
+  {
+    "id": 45,
+    "control": false,
+    "admin": false,
+    "en": "A set of blood-drenched claws from a massive demon's hand. Suitable as a trophy for a kinetic crusher."
+  },
+  {
+    "id": 46,
+    "control": false,
+    "admin": false,
+    "en": "Ghostly claws tear your body apart!"
+  },
+  {
+    "id": 47,
+    "control": false,
+    "admin": false,
+    "en": "{#0} analyzes {#1}'s vitals."
+  },
+  {
+    "id": 48,
+    "control": false,
+    "admin": false,
+    "en": "Savannah-Ivanov armor"
+  },
+  {
+    "id": 49,
+    "control": false,
+    "admin": false,
+    "en": "Grape Juice"
+  },
+  {
+    "id": 50,
+    "control": false,
+    "admin": false,
+    "en": "Causes {#0} when attached to a kinetic crusher."
+  },
+  {
+    "id": 51,
+    "control": false,
+    "admin": false,
+    "en": "Neutralizes many common toxins and scales with unique medicine in the system. Diluted with granibitaluri."
+  },
+  {
+    "id": 52,
+    "control": false,
+    "admin": false,
+    "en": "A white wifebeater on top of some cargo pants. For when you need to carry various beers."
+  },
+  {
+    "id": 53,
+    "control": false,
+    "admin": false,
+    "en": "We need {#0} fish to populate our aquariums with. Fishes that are dead or bought from cargo will only be paid half as much."
+  },
+  {
+    "id": 54,
+    "control": false,
+    "admin": true,
+    "en": "Sound emitter activated."
+  },
+  {
+    "id": 55,
+    "control": false,
+    "admin": false,
+    "en": "bodypart upgrade autosurgeon"
+  },
+  {
+    "id": 56,
+    "control": false,
+    "admin": false,
+    "en": "bluespace locator"
+  },
+  {
+    "id": 57,
+    "control": false,
+    "admin": false,
+    "en": "Transfer process initiated. Sending request for AI approval..."
+  },
+  {
+    "id": 58,
+    "control": false,
+    "admin": false,
+    "en": "{#0} successfully repairs {#1}'s skull with {#2}."
+  },
+  {
+    "id": 59,
+    "control": false,
+    "admin": false,
+    "en": "Ensure the air is breathable on the station, fill oxygen tanks, fight fires, purify the air."
+  },
+  {
+    "id": 60,
+    "control": false,
+    "admin": false,
+    "en": "Touchy"
+  },
+  {
+    "id": 61,
+    "control": false,
+    "admin": false,
+    "en": "A bottle of tea astra, known for the rather unusual tastes the leaf is known to give when brewed."
+  },
+  {
+    "id": 62,
+    "control": false,
+    "admin": false,
+    "en": "A folded membrane which rapidly expands into a simple door on activation."
+  },
+  {
+    "id": 63,
+    "control": false,
+    "admin": false,
+    "en": "Lobster Claw Trophy"
+  },
+  {
+    "id": 64,
+    "control": false,
+    "admin": false,
+    "en": "A horrible, alive-looking weapon that pulses every so often. The tendril created this monstrosity to mimic and compete with those who invade the land."
+  },
+  {
+    "id": 65,
+    "control": false,
+    "admin": false,
+    "en": "Are we sure we wish to fake our own death?"
+  },
+  {
+    "id": 66,
+    "control": false,
+    "admin": false,
+    "en": "Whiskey Cola"
+  },
+  {
+    "id": 67,
+    "control": false,
+    "admin": false,
+    "en": "Igniting"
+  },
+  {
+    "id": 68,
+    "control": false,
+    "admin": false,
+    "en": "Lighting plate"
+  },
+  {
+    "id": 69,
+    "control": false,
+    "admin": false,
+    "en": "When it comes time for your second attempt at starting the SM: Take this sign, give it a good toss towards the crystal, and watch it soar through the air."
+  },
+  {
+    "id": 70,
+    "control": false,
+    "admin": false,
+    "en": "Incoming Message"
+  },
+  {
+    "id": 71,
+    "control": false,
+    "admin": false,
+    "en": "Dessert of the ancient military ration designed for ground troops. This one is an amorphous apple pie."
+  },
+  {
+    "id": 72,
+    "control": false,
+    "admin": false,
+    "en": "These ears to seem to be from a feline of some type"
+  },
+  {
+    "id": 73,
+    "control": false,
+    "admin": false,
+    "en": "A slice of cured salami."
+  },
+  {
+    "id": 74,
+    "control": false,
+    "admin": false,
+    "en": "You're thrust back into the chaos of past! Explosions! Gunfire! Emotions, gone AWOL!"
+  },
+  {
+    "id": 75,
+    "control": false,
+    "admin": false,
+    "en": "Ready-Donk Meal: Donkhiladas"
+  },
+  {
+    "id": 76,
+    "control": false,
+    "admin": false,
+    "en": "Syndicate Cruiser Armory"
+  },
+  {
+    "id": 77,
+    "control": false,
+    "admin": false,
+    "en": "Your {#0} explodes!"
+  },
+  {
+    "id": 78,
+    "control": false,
+    "admin": false,
+    "en": "Abnormal activity has been detected in the network. Check system logs for more information"
+  },
+  {
+    "id": 79,
+    "control": false,
+    "admin": false,
+    "en": "Regulates the transfer of air between two tanks."
+  },
+  {
+    "id": 80,
+    "control": false,
+    "admin": false,
+    "en": "A cozy winter coat, covered in thick fur. The breast features a proud yellow chevron, reminding everyone that you're the second banana."
+  },
+  {
+    "id": 81,
+    "control": false,
+    "admin": false,
+    "en": "Your {#0} causes {#1} to go stumbling about in a confuzed daze!"
+  },
+  {
+    "id": 82,
+    "control": false,
+    "admin": false,
+    "en": "An aggressively bittersweet liqueur flavored with cinchona bark and other botanicals. Perfect for stimulating one's appetite or fighting off malaria."
+  },
+  {
+    "id": 83,
+    "control": false,
+    "admin": false,
+    "en": "Raptoral prototype right forelimb"
+  },
+  {
+    "id": 84,
+    "control": false,
+    "admin": false,
+    "en": "cutlet"
+  },
+  {
+    "id": 85,
+    "control": false,
+    "admin": false,
+    "en": "A telescreen that connects to the interrogation room's camera."
+  },
+  {
+    "id": 86,
+    "control": false,
+    "admin": false,
+    "en": "Ashen Passage"
+  },
+  {
+    "id": 87,
+    "control": false,
+    "admin": false,
+    "en": "{#0} scoops a spoonful into {#1} mouth."
+  },
+  {
+    "id": 88,
+    "control": false,
+    "admin": false,
+    "en": "An incredibly swift enchanted blade resonating at a frequency high enough to be able to slice through anything."
+  },
+  {
+    "id": 89,
+    "control": false,
+    "admin": false,
+    "en": "Extended is the absence of a Storyteller. It will not spawn a single event of any sort, or run any Antagonists. Best for rounds where the population is so low that not even peaceful storytellers are low enough."
+  },
+  {
+    "id": 90,
+    "control": false,
+    "admin": false,
+    "en": "Cargo Maintenance"
+  },
+  {
+    "id": 91,
+    "control": false,
+    "admin": false,
+    "en": "{#0} twitches."
+  },
+  {
+    "id": 92,
+    "control": false,
+    "admin": false,
+    "en": "Nitrium"
+  },
+  {
+    "id": 93,
+    "control": false,
+    "admin": false,
+    "en": "Respiratory Damage"
+  },
+  {
+    "id": 94,
+    "control": false,
+    "admin": false,
+    "en": "cell installed"
+  },
+  {
+    "id": 95,
+    "control": false,
+    "admin": false,
+    "en": "A robust messenger bag issued to Nanotrasen's finest guard dogs, with extra TACTICAL POCKETS. Whatever that even means."
+  },
+  {
+    "id": 96,
+    "control": false,
+    "admin": false,
+    "en": "Welcome!"
+  },
+  {
+    "id": 97,
+    "control": false,
+    "admin": false,
+    "en": "A big sandwich with crispy fried katsu, bacon, kimchi slaw and salad, all on reispan bread. Truly the king of meat between bread."
+  },
+  {
+    "id": 98,
+    "control": false,
+    "admin": false,
+    "en": "bone saw"
+  },
+  {
+    "id": 99,
+    "control": false,
+    "admin": false,
+    "en": "Ankle coverings. Show off your style with these shiny red ones!"
+  },
+  {
+    "id": 100,
+    "control": false,
+    "admin": false,
+    "en": "secequipment"
+  },
+  {
+    "id": 101,
+    "control": false,
+    "admin": false,
+    "en": "You hear echoing laughter from above..but it is dull and distant."
+  },
+  {
+    "id": 102,
+    "control": false,
+    "admin": false,
+    "en": "MULTIKEYING: {#0} has a matching CID+IP with another player and is clearly multikeying. They have been warned to leave the server or risk getting banned."
+  },
+  {
+    "id": 103,
+    "control": false,
+    "admin": false,
+    "en": "A gigantic wrench made illegal because of its many incidents involving this tool."
+  },
+  {
+    "id": 104,
+    "control": false,
+    "admin": false,
+    "en": "Mechanic's Overalls"
+  },
+  {
+    "id": 105,
+    "control": false,
+    "admin": false,
+    "en": "This target is already affected by a glare!"
+  },
+  {
+    "id": 106,
+    "control": false,
+    "admin": false,
+    "en": "Enter amount to transfer"
+  },
+  {
+    "id": 107,
+    "control": false,
+    "admin": false,
+    "en": "It has infinite coins available for use."
+  },
+  {
+    "id": 108,
+    "control": false,
+    "admin": false,
+    "en": "Kiboko Grenade Magazine"
+  },
+  {
+    "id": 109,
+    "control": false,
+    "admin": false,
+    "en": "{#0} does not work on beings of pure evil!"
+  },
+  {
+    "id": 110,
+    "control": false,
+    "admin": false,
+    "en": "Whole Message"
+  },
+  {
+    "id": 111,
+    "control": false,
+    "admin": false,
+    "en": "{#0} {#1} limp and unresponsive; they're still twitching on occasion, perhaps {#2} can still be saved..!"
+  },
+  {
+    "id": 112,
+    "control": false,
+    "admin": false,
+    "en": "This is Hoppy. They're a corgi-...urmm... bunny rabbit."
+  },
+  {
+    "id": 113,
+    "control": false,
+    "admin": false,
+    "en": "teargas grenade"
+  },
+  {
+    "id": 114,
+    "control": false,
+    "admin": false,
+    "en": "chest press machine"
+  },
+  {
+    "id": 115,
+    "control": false,
+    "admin": false,
+    "en": "tracheae"
+  },
+  {
+    "id": 116,
+    "control": false,
+    "admin": false,
+    "en": "scanning..."
+  },
+  {
+    "id": 117,
+    "control": false,
+    "admin": false,
+    "en": "{#0} Protean modsuit"
+  },
+  {
+    "id": 118,
+    "control": false,
+    "admin": false,
+    "en": "auth 'akjv9c88asdf12nb' {#0}"
+  },
+  {
+    "id": 119,
+    "control": false,
+    "admin": false,
+    "en": "{#0} bops you with {#1} {#2}!"
+  },
+  {
+    "id": 120,
+    "control": false,
+    "admin": false,
+    "en": "needs stable ground!"
+  },
+  {
+    "id": 121,
+    "control": false,
+    "admin": false,
+    "en": "This {#0} is dirty! But it still probably has a few wipes left in it."
+  },
+  {
+    "id": 122,
+    "control": false,
+    "admin": false,
+    "en": "Shambling Cargo Technicain"
+  },
+  {
+    "id": 123,
+    "control": false,
+    "admin": false,
+    "en": "Exosuit Torso ({#0}Savannah-Ivanov{#1})"
+  },
+  {
+    "id": 124,
+    "control": false,
+    "admin": false,
+    "en": "Maltese Falcon MK2"
+  },
+  {
+    "id": 125,
+    "control": false,
+    "admin": false,
+    "en": "You are not close enough to perform the rite."
+  },
+  {
+    "id": 126,
+    "control": false,
+    "admin": false,
+    "en": "beacon limit reached!"
+  },
+  {
+    "id": 127,
+    "control": false,
+    "admin": false,
+    "en": "Un-evolve all abilities and refund genetic points."
+  },
+  {
+    "id": 128,
+    "control": false,
+    "admin": false,
+    "en": "%SPOOKY%"
+  },
+  {
+    "id": 129,
+    "control": false,
+    "admin": false,
+    "en": "scream"
+  },
+  {
+    "id": 130,
+    "control": false,
+    "admin": false,
+    "en": "You begin climbing out from the ventilation system..."
+  },
+  {
+    "id": 131,
+    "control": false,
+    "admin": false,
+    "en": "is where you purchase more abilities beyond your starting kit. You have 10 genetic points to spend on abilities and you are able to readapt after absorbing a body, refunding your points for different kits."
+  },
+  {
+    "id": 132,
+    "control": false,
+    "admin": false,
+    "en": "An advanced grenade that rapidly cools its contents upon detonation."
+  },
+  {
+    "id": 133,
+    "control": false,
+    "admin": false,
+    "en": "A luxurious coat with genuine fur along the collar, a exotic suit worn by usually Special Operations Officers of Central Command, it's woven with excellent fabrics, while also housing technology to render the wearer safe from space's vaccum, and freezing temperatures."
+  },
+  {
+    "id": 134,
+    "control": false,
+    "admin": false,
+    "en": "{#0} begins putting {#1} {#2}'s antenna up {#3} nose! It looks like {#4} trying to give {#5}self cancer!"
+  },
+  {
+    "id": 135,
+    "control": false,
+    "admin": false,
+    "en": "heart of freedom"
+  },
+  {
+    "id": 136,
+    "control": false,
+    "admin": false,
+    "en": "Watermelon Juice"
+  },
+  {
+    "id": 137,
+    "control": false,
+    "admin": false,
+    "en": "pulled {#0} piece{#1}"
+  },
+  {
+    "id": 138,
+    "control": false,
+    "admin": false,
+    "en": "Custodial Closet Access Card"
+  },
+  {
+    "id": 139,
+    "control": false,
+    "admin": false,
+    "en": "Reanimation Virus Alert"
+  },
+  {
+    "id": 140,
+    "control": false,
+    "admin": false,
+    "en": "A follower of Karl Barx."
+  },
+  {
+    "id": 141,
+    "control": false,
+    "admin": false,
+    "en": "A simple semi-formal uniform consisting of a grayish-blue shirt and off-white slacks, paired with a ridiculous, but mandatory, tie."
+  },
+  {
+    "id": 142,
+    "control": false,
+    "admin": false,
+    "en": "{#0} wins when they {#1}"
+  },
+  {
+    "id": 143,
+    "control": false,
+    "admin": false,
+    "en": "{#0}Component Printer"
+  },
+  {
+    "id": 144,
+    "control": false,
+    "admin": false,
+    "en": "Bone Dust"
+  },
+  {
+    "id": 145,
+    "control": false,
+    "admin": false,
+    "en": "Shelter Alpha"
+  },
+  {
+    "id": 146,
+    "control": false,
+    "admin": false,
+    "en": "Blows right through you like a space wind."
+  },
+  {
+    "id": 147,
+    "control": false,
+    "admin": false,
+    "en": "worn shirt"
+  },
+  {
+    "id": 148,
+    "control": false,
+    "admin": false,
+    "en": "You remove the dead plant from {#0}."
+  },
+  {
+    "id": 149,
+    "control": false,
+    "admin": false,
+    "en": "extinguisher cabinet"
+  },
+  {
+    "id": 150,
+    "control": false,
+    "admin": false,
+    "en": "Contains a single container of NIF repair fluid, good for up to 5 uses."
+  },
+  {
+    "id": 151,
+    "control": false,
+    "admin": false,
+    "en": "These restorative peptides not only speed up wound healing, but are nutritious as well!"
+  },
+  {
+    "id": 152,
+    "control": false,
+    "admin": false,
+    "en": "For the love of the game."
+  },
+  {
+    "id": 153,
+    "control": false,
+    "admin": false,
+    "en": "Papilionoidea cells"
+  },
+  {
+    "id": 154,
+    "control": false,
+    "admin": false,
+    "en": "{#0} Security Break Room"
+  },
+  {
+    "id": 155,
+    "control": false,
+    "admin": false,
+    "en": "Fail."
+  },
+  {
+    "id": 156,
+    "control": false,
+    "admin": false,
+    "en": "{#0} interdyne brute bandage box"
+  },
+  {
+    "id": 157,
+    "control": false,
+    "admin": false,
+    "en": "You burst out in a fit of uncontrollable laughter!"
+  },
+  {
+    "id": 158,
+    "control": false,
+    "admin": false,
+    "en": "This hides every antagonist prompt for the rest of the round, not just this one. You can turn them back on with the Clear Poll Ignores verb in the OOC tab."
+  },
+  {
+    "id": 159,
+    "control": false,
+    "admin": false,
+    "en": "{#0} cracks, and spills out a liquid goo, which reforms into a mask!"
+  },
+  {
+    "id": 160,
+    "control": false,
+    "admin": true,
+    "en": "{#0} ran {#1} empty queries."
+  },
+  {
+    "id": 161,
+    "control": false,
+    "admin": false,
+    "en": "crossbred slime extract"
+  },
+  {
+    "id": 162,
+    "control": false,
+    "admin": false,
+    "en": "The structure of this surprisingly intact teleporter suggests that it was once part of a larger structure, but what remains of said structure, if anything, can only be guessed at."
+  },
+  {
+    "id": 163,
+    "control": false,
+    "admin": true,
+    "en": "Weapons Systems Update:"
+  },
+  {
+    "id": 164,
+    "control": false,
+    "admin": false,
+    "en": "Put held thing in belt or take out most recent thing from belt"
+  },
+  {
+    "id": 165,
+    "control": false,
+    "admin": false,
+    "en": "Pieces of paper scattering to the wind."
+  },
+  {
+    "id": 166,
+    "control": false,
+    "admin": false,
+    "en": "Light Syndicate vessel with laser turrets. Spawns with a Syndicate mob in the bridge."
+  },
+  {
+    "id": 167,
+    "control": false,
+    "admin": false,
+    "en": "Guard Baton (Belt)"
+  },
+  {
+    "id": 168,
+    "control": false,
+    "admin": false,
+    "en": "It's made of metal."
+  },
+  {
+    "id": 169,
+    "control": false,
+    "admin": false,
+    "en": "A sausage coated in thick beer batter, best served with a portion of chips wrapped in a newspaper, it however, is pure cholesterol, Scottish people eat it. Few of them make it to 60."
+  },
+  {
+    "id": 170,
+    "control": false,
+    "admin": false,
+    "en": "The best dog bone money can have exported to a space station. A perfect gift for a dog."
+  },
+  {
+    "id": 171,
+    "control": false,
+    "admin": false,
+    "en": "A bluespace capsule used to store pets of the more... dangerous variety. This one seems to have a tighter lock than usual!"
+  },
+  {
+    "id": 172,
+    "control": false,
+    "admin": false,
+    "en": "Economy"
+  },
+  {
+    "id": 173,
+    "control": false,
+    "admin": false,
+    "en": "reagent shovel"
+  },
+  {
+    "id": 174,
+    "control": false,
+    "admin": false,
+    "en": "slag"
+  },
+  {
+    "id": 175,
+    "control": false,
+    "admin": false,
+    "en": "{#0} fixes some of the dents on {#1}."
+  },
+  {
+    "id": 176,
+    "control": false,
+    "admin": false,
+    "en": "A body camera device attachable to most outerwear. There's an instructions tag if you look a little closer..."
+  },
+  {
+    "id": 177,
+    "control": false,
+    "admin": false,
+    "en": "inferno pistol"
+  },
+  {
+    "id": 178,
+    "control": false,
+    "admin": false,
+    "en": "You can't move upwards!"
+  },
+  {
+    "id": 179,
+    "control": false,
+    "admin": true,
+    "en": "Pick file:"
+  },
+  {
+    "id": 180,
+    "control": false,
+    "admin": false,
+    "en": "must be made on solid ground!"
+  },
+  {
+    "id": 181,
+    "control": false,
+    "admin": false,
+    "en": "genpop storage locker - {#0}"
+  },
+  {
+    "id": 182,
+    "control": false,
+    "admin": false,
+    "en": "blocking glow"
+  },
+  {
+    "id": 183,
+    "control": false,
+    "admin": false,
+    "en": "Pick a Destination"
+  },
+  {
+    "id": 184,
+    "control": false,
+    "admin": false,
+    "en": "mushroom suit"
+  },
+  {
+    "id": 185,
+    "control": false,
+    "admin": false,
+    "en": "A TerraGov standard caseless fragmentation rifle round. Shatters upon impact, ejecting sharp shrapnel that can potentially incapacitate targets."
+  },
+  {
+    "id": 186,
+    "control": false,
+    "admin": false,
+    "en": "A pale, almost creamy prison jumpskirt, this one denotes a low security prisoner, things like fraud and anything white collar. Its suit sensors are stuck in the {#0}Fully On{#1} position."
+  },
+  {
+    "id": 187,
+    "control": false,
+    "admin": false,
+    "en": "The likelihood of the plant to randomize stats or mutate. Affects quality of resulting food & drinks."
+  },
+  {
+    "id": 188,
+    "control": false,
+    "admin": false,
+    "en": "pAI Request!"
+  },
+  {
+    "id": 189,
+    "control": false,
+    "admin": false,
+    "en": "Experimental Cloning Pod"
+  },
+  {
+    "id": 190,
+    "control": false,
+    "admin": false,
+    "en": "A big bowl of spicy, savoury soup made with rootbread. Heavily seasoned, and very tasty."
+  },
+  {
+    "id": 191,
+    "control": false,
+    "admin": false,
+    "en": "a silly bike horn! Honk!"
+  },
+  {
+    "id": 192,
+    "control": false,
+    "admin": false,
+    "en": "healing {#0}..."
+  },
+  {
+    "id": 193,
+    "control": false,
+    "admin": false,
+    "en": "Mute reason: {#0}"
+  },
+  {
+    "id": 194,
+    "control": false,
+    "admin": false,
+    "en": "You make the square-glyph, and much to the Trickster's promise, {#0} is suddenly more appetizing!"
+  },
+  {
+    "id": 195,
+    "control": false,
+    "admin": false,
+    "en": "{#0} unbuckles you from {#1}."
+  },
+  {
+    "id": 196,
+    "control": false,
+    "admin": false,
+    "en": "open button first!"
+  },
+  {
+    "id": 197,
+    "control": false,
+    "admin": false,
+    "en": "Claim at your local Arcade Computer for Prizes!"
+  },
+  {
+    "id": 198,
+    "control": false,
+    "admin": false,
+    "en": "A Multiple Utility Load Effector bot."
+  },
+  {
+    "id": 199,
+    "control": false,
+    "admin": false,
+    "en": ".160 smart bullet"
+  },
+  {
+    "id": 200,
+    "control": false,
+    "admin": false,
+    "en": "Ghoul Mutation Toxin"
+  },
+  {
+    "id": 201,
+    "control": false,
+    "admin": false,
+    "en": "Lavaland Syndicate Comms Agent"
+  },
+  {
+    "id": 202,
+    "control": false,
+    "admin": false,
+    "en": "{#0} starts picking you up!"
+  },
+  {
+    "id": 203,
+    "control": false,
+    "admin": false,
+    "en": "Your eyes are already adapted!"
+  },
+  {
+    "id": 204,
+    "control": false,
+    "admin": false,
+    "en": "You feel the magic of the dice is restricted to ordinary humans!"
+  },
+  {
+    "id": 205,
+    "control": false,
+    "admin": false,
+    "en": "Contains spares of every supply job skillchip."
+  },
+  {
+    "id": 206,
+    "control": false,
+    "admin": false,
+    "en": "Security"
+  },
+  {
+    "id": 207,
+    "control": false,
+    "admin": false,
+    "en": "Carpellosis"
+  },
+  {
+    "id": 208,
+    "control": false,
+    "admin": false,
+    "en": "{#0} Starway Transit billboard"
+  },
+  {
+    "id": 209,
+    "control": false,
+    "admin": false,
+    "en": "A layered Mediterranean dish made of eggplants, mixed veggies, and meat with a topping of bechamel sauce. Sliceable"
+  },
+  {
+    "id": 210,
+    "control": false,
+    "admin": false,
+    "en": "{#0} lays an egg!"
+  },
+  {
+    "id": 211,
+    "control": false,
+    "admin": false,
+    "en": "Minor Skin Breakage"
+  },
+  {
+    "id": 212,
+    "control": false,
+    "admin": false,
+    "en": "Frozen pineapple pop"
+  },
+  {
+    "id": 213,
+    "control": false,
+    "admin": false,
+    "en": "Money Available:"
+  },
+  {
+    "id": 214,
+    "control": false,
+    "admin": false,
+    "en": "You cannot directly remove reagents from {#0}!"
+  },
+  {
+    "id": 215,
+    "control": false,
+    "admin": false,
+    "en": "You feel the sudden urge to game."
+  },
+  {
+    "id": 216,
+    "control": false,
+    "admin": false,
+    "en": "{#0} DNA injector (Anti-Geladikinesis)"
+  },
+  {
+    "id": 217,
+    "control": false,
+    "admin": true,
+    "en": "{#0} set the charge of {#1} to {#2}."
+  },
+  {
+    "id": 218,
+    "control": false,
+    "admin": false,
+    "en": "{#0} {#1} has been released from {#2} {#3}. Cause: {#4}"
+  },
+  {
+    "id": 219,
+    "control": false,
+    "admin": false,
+    "en": "A 'tactical' skirtleneck fashioned to the likeness of a maid outfit. Why the Syndicate has these, you'll never know."
+  },
+  {
+    "id": 220,
+    "control": false,
+    "admin": false,
+    "en": "Mass Traitors"
+  },
+  {
+    "id": 221,
+    "control": false,
+    "admin": false,
+    "en": "Vox Primalis Darkteal Tail"
+  },
+  {
+    "id": 222,
+    "control": false,
+    "admin": false,
+    "en": "{#0} suddenly vanishes into thin air!"
+  },
+  {
+    "id": 223,
+    "control": false,
+    "admin": false,
+    "en": "magmawing watcher"
+  },
+  {
+    "id": 224,
+    "control": false,
+    "admin": false,
+    "en": "The monitor should be {#0} on to complete it."
+  },
+  {
+    "id": 225,
+    "control": false,
+    "admin": false,
+    "en": "Looks like this belongs in a very old movie set."
+  },
+  {
+    "id": 226,
+    "control": false,
+    "admin": false,
+    "en": "A custom made pyrotechnical grenade. Heats up contents upon ignition."
+  },
+  {
+    "id": 227,
+    "control": false,
+    "admin": false,
+    "en": "{#0} DeForest Medical crate"
+  },
+  {
+    "id": 228,
+    "control": false,
+    "admin": false,
+    "en": "A medical device used to stop severe bleeding from a limb."
+  },
+  {
+    "id": 229,
+    "control": false,
+    "admin": false,
+    "en": "{#0} Obrez Moderna"
+  },
+  {
+    "id": 230,
+    "control": false,
+    "admin": false,
+    "en": "Something interesting"
+  },
+  {
+    "id": 231,
+    "control": false,
+    "admin": false,
+    "en": "robotic eyes!"
+  },
+  {
+    "id": 232,
+    "control": false,
+    "admin": false,
+    "en": ".35 Sol ripper bullet"
+  },
+  {
+    "id": 233,
+    "control": false,
+    "admin": false,
+    "en": "entertainment radio"
+  },
+  {
+    "id": 234,
+    "control": false,
+    "admin": false,
+    "en": "Everything feels really heavy!"
+  },
+  {
+    "id": 235,
+    "control": false,
+    "admin": false,
+    "en": "jupiter cup"
+  },
+  {
+    "id": 236,
+    "control": false,
+    "admin": false,
+    "en": "(Pointless) Badassery"
+  },
+  {
+    "id": 237,
+    "control": false,
+    "admin": false,
+    "en": "unspooled tape"
+  },
+  {
+    "id": 238,
+    "control": false,
+    "admin": false,
+    "en": "The discord subsystem hasn't initialized yet!"
+  },
+  {
+    "id": 239,
+    "control": false,
+    "admin": false,
+    "en": "{#0} shatters, freezing time itself!"
+  },
+  {
+    "id": 240,
+    "control": false,
+    "admin": false,
+    "en": "Disliked"
+  },
+  {
+    "id": 241,
+    "control": false,
+    "admin": false,
+    "en": "Acrador 2 (Normal)"
+  },
+  {
+    "id": 242,
+    "control": false,
+    "admin": false,
+    "en": "Centcom's special free-frequency intercom. It's a versatile tool that can be tuned to any frequency, granting you access to channels you're not supposed to be on. Plus, it comes equipped with a built-in voice amplifier for crystal-clear communication."
+  },
+  {
+    "id": 243,
+    "control": false,
+    "admin": false,
+    "en": "Search Ore..."
+  },
+  {
+    "id": 244,
+    "control": false,
+    "admin": false,
+    "en": "assembly unsecured"
+  },
+  {
+    "id": 245,
+    "control": false,
+    "admin": false,
+    "en": "Contains antiviral agents."
+  },
+  {
+    "id": 246,
+    "control": false,
+    "admin": false,
+    "en": "nanofrost smoke"
+  },
+  {
+    "id": 247,
+    "control": false,
+    "admin": false,
+    "en": "To function, you are to drain the life essence from humans. This essence is a resource, as well as your health, and will power all of your abilities."
+  },
+  {
+    "id": 248,
+    "control": false,
+    "admin": false,
+    "en": "A handheld tracking device that locks onto certain signals. This one is configured to locate any GoldenEye keycards."
+  },
+  {
+    "id": 249,
+    "control": false,
+    "admin": false,
+    "en": "Thank you for your patronage!"
+  },
+  {
+    "id": 250,
+    "control": false,
+    "admin": false,
+    "en": "flare particle"
+  },
+  {
+    "id": 251,
+    "control": false,
+    "admin": false,
+    "en": "Are you sure you wish to quit?"
+  },
+  {
+    "id": 252,
+    "control": false,
+    "admin": false,
+    "en": "Anosmia"
+  },
+  {
+    "id": 253,
+    "control": false,
+    "admin": false,
+    "en": "Lock Betting"
+  },
+  {
+    "id": 254,
+    "control": false,
+    "admin": false,
+    "en": "You secure the panel on {#0}."
+  },
+  {
+    "id": 255,
+    "control": false,
+    "admin": false,
+    "en": "empty crepes wrapper"
+  },
+  {
+    "id": 256,
+    "control": false,
+    "admin": false,
+    "en": "alt + click to {#0} the dust cover."
+  },
+  {
+    "id": 257,
+    "control": false,
+    "admin": false,
+    "en": "A large wooden barrel. You can ferment fruits and such inside it, or just use it to hold reagents."
+  },
+  {
+    "id": 258,
+    "control": false,
+    "admin": false,
+    "en": "Looks like someone started shakily writing a will in space common, but were interrupted by something bloody..."
+  },
+  {
+    "id": 259,
+    "control": false,
+    "admin": false,
+    "en": "exosuit repair droid"
+  },
+  {
+    "id": 260,
+    "control": false,
+    "admin": false,
+    "en": "You check if {#0} is rotten."
+  },
+  {
+    "id": 261,
+    "control": false,
+    "admin": false,
+    "en": "Thirteen's ID Card (Reaper)"
+  },
+  {
+    "id": 262,
+    "control": false,
+    "admin": false,
+    "en": "Anomaly stability now at 100% optimization."
+  },
+  {
+    "id": 263,
+    "control": false,
+    "admin": false,
+    "en": "Mushroom Cap"
+  },
+  {
+    "id": 264,
+    "control": false,
+    "admin": false,
+    "en": "HYAH!"
+  },
+  {
+    "id": 265,
+    "control": false,
+    "admin": false,
+    "en": "Just like a real brain slug!"
+  },
+  {
+    "id": 266,
+    "control": false,
+    "admin": false,
+    "en": "Whiskey-imbued cream, what else would you expect from the Irish?"
+  },
+  {
+    "id": 267,
+    "control": false,
+    "admin": false,
+    "en": "...but {#0} can't bring {#1} to hurt anyone!"
+  },
+  {
+    "id": 268,
+    "control": false,
+    "admin": false,
+    "en": "no anchor bolts!"
+  },
+  {
+    "id": 269,
+    "control": false,
+    "admin": true,
+    "en": "Absolute Destruction. Will crash the shuttle far into the station."
+  },
+  {
+    "id": 270,
+    "control": false,
+    "admin": false,
+    "en": "A brave janitor cyborg gave its life to produce such an amazing combination of speed and utility."
+  },
+  {
+    "id": 271,
+    "control": false,
+    "admin": false,
+    "en": "{#0} {#1}n't seem all there..."
+  },
+  {
+    "id": 272,
+    "control": false,
+    "admin": false,
+    "en": "You cannot ventcrawl while holding items!"
+  },
+  {
+    "id": 273,
+    "control": false,
+    "admin": false,
+    "en": "A good ferry for a graceful trip with a breeze. Comes with rechargers."
+  },
+  {
+    "id": 274,
+    "control": false,
+    "admin": false,
+    "en": "{#0} deconstructs {#1}!"
+  },
+  {
+    "id": 275,
+    "control": false,
+    "admin": false,
+    "en": "Do you want to customize your declaration?"
+  },
+  {
+    "id": 276,
+    "control": false,
+    "admin": false,
+    "en": "hunter spider"
+  },
+  {
+    "id": 277,
+    "control": false,
+    "admin": false,
+    "en": "A blue helmet used to distinguish non-combatant {#0}PRESS{#1} members, like anyone cares."
+  },
+  {
+    "id": 278,
+    "control": false,
+    "admin": false,
+    "en": "lawyer's blue bunny ears"
+  },
+  {
+    "id": 279,
+    "control": false,
+    "admin": false,
+    "en": "Dirty Belly Prefs"
+  },
+  {
+    "id": 280,
+    "control": false,
+    "admin": false,
+    "en": "outstretched wings"
+  },
+  {
+    "id": 281,
+    "control": false,
+    "admin": false,
+    "en": "Comparison"
+  },
+  {
+    "id": 282,
+    "control": false,
+    "admin": false,
+    "en": "{#0} Subtle PDA message from {#1}, {#2}{#3}{#4}{#5} {#6}"
+  },
+  {
+    "id": 283,
+    "control": false,
+    "admin": false,
+    "en": "Watchers which fail to absorb enough heat during their development become fragile, but share their internal chill with their enemies."
+  },
+  {
+    "id": 284,
+    "control": false,
+    "admin": false,
+    "en": "- grounds cartridge is empty."
+  },
+  {
+    "id": 285,
+    "control": false,
+    "admin": false,
+    "en": "{#0} is on!"
+  },
+  {
+    "id": 286,
+    "control": false,
+    "admin": false,
+    "en": "There is not enough hair left to shave!"
+  },
+  {
+    "id": 287,
+    "control": false,
+    "admin": false,
+    "en": "A very sleek, albeit outdated, naval captain's uniform for those who think they're commanding a battleship."
+  },
+  {
+    "id": 288,
+    "control": false,
+    "admin": false,
+    "en": "construction not completed!"
+  },
+  {
+    "id": 289,
+    "control": false,
+    "admin": false,
+    "en": "You are shocked by {#0} {#1}, causing your crowbar to slip out!"
+  },
+  {
+    "id": 290,
+    "control": false,
+    "admin": false,
+    "en": "Marish"
+  },
+  {
+    "id": 291,
+    "control": false,
+    "admin": false,
+    "en": "syndicate bomb"
+  },
+  {
+    "id": 292,
+    "control": false,
+    "admin": false,
+    "en": "End Holocall"
+  },
+  {
+    "id": 293,
+    "control": false,
+    "admin": false,
+    "en": "surplus .223 bullet"
+  },
+  {
+    "id": 294,
+    "control": false,
+    "admin": false,
+    "en": "Will be consumed by the Supermatter to generate power."
+  },
+  {
+    "id": 295,
+    "control": false,
+    "admin": false,
+    "en": "A weak beanbag slug for riot control."
+  },
+  {
+    "id": 296,
+    "control": false,
+    "admin": false,
+    "en": "shrapnel"
+  },
+  {
+    "id": 297,
+    "control": false,
+    "admin": false,
+    "en": "{#0} created a ghoul, {#1}."
+  },
+  {
+    "id": 298,
+    "control": false,
+    "admin": false,
+    "en": "circuit needs to be in a compatible shell"
+  },
+  {
+    "id": 299,
+    "control": false,
+    "admin": false,
+    "en": "Hawaiian Overshirt (Worn)"
+  },
+  {
+    "id": 300,
+    "control": false,
+    "admin": false,
+    "en": "A misshapen fish-thing all covered in stubby little tendrils."
+  },
+  {
+    "id": 301,
+    "control": true,
+    "admin": false,
+    "en": "Buttered Toast"
+  },
+  {
+    "id": 302,
+    "control": true,
+    "admin": false,
+    "en": "Deathclaw meat"
+  },
+  {
+    "id": 303,
+    "control": true,
+    "admin": false,
+    "en": "Your summoner has died!"
+  },
+  {
+    "id": 304,
+    "control": true,
+    "admin": false,
+    "en": "Space-Ruin Pirate Fort"
+  },
+  {
+    "id": 305,
+    "control": true,
+    "admin": false,
+    "en": "tram central controller"
+  }
+]

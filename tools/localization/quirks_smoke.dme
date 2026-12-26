@@ -1,0 +1,112 @@
+// Standalone locale smoke test for DreamMaker and DreamDaemon.
+// Compile this DME by itself and run its DMB in an isolated test directory.
+#define DEV_PREFS_PATH "dev"
+#define GLOBAL_LIST_INIT(Key, Initial) /datum/fixture_globals/var/list/##Key
+
+var/global/datum/fixture_globals/GLOB = new
+
+/datum/fixture_globals
+/client
+	var/datum/preferences/prefs
+	var/list/tgui_windows = list()
+
+/datum/tgui_window
+	var/client/client
+
+/datum/tgui_window/proc/is_ready()
+	return FALSE
+
+/datum/tgui_window/proc/send_message(type, list/payload)
+	return
+
+/datum/client_interface
+	var/datum/preferences/prefs = new
+
+/mob
+	var/datum/client_interface/mock_client
+
+/datum/preferences
+	var/client/parent
+	var/path
+	var/datum/json_savefile/savefile = new
+
+/datum/json_savefile
+	var/list/entries = list()
+	var/save_calls = 0
+
+/datum/json_savefile/proc/set_entry(key, value)
+	entries[key] = value
+
+/datum/json_savefile/proc/save()
+	save_calls++
+
+/datum/record/crew
+
+#include "../../code/__DEFINES/span.dm"
+#include "../../code/__DEFINES/~skyrat_defines/span.dm"
+#include "../../code/__DEFINES/~~bubber_defines/span.dm"
+#include "../../code/__DEFINES/~~~splurt_defines/span.dm"
+#include "../../modular_zzplurt/code/localization/localization.dm"
+#include "../../modular_zzplurt/code/localization/hud.dm"
+#include "../../modular_zzplurt/code/localization/hud.generated.dm"
+#include "../../modular_zzplurt/code/localization/preferences.dm"
+#include "../../modular_zzplurt/code/localization/quirks.generated.dm"
+
+/proc/assert_equal(actual, expected, message)
+	if(actual != expected)
+		world.log << "FAILED: [message]: '[actual]' expected '[expected]'"
+		CRASH(message)
+
+/world/New()
+	. = ..()
+	spawn(0)
+		run_tests()
+		world.log << "STNP_SMOKE_OK"
+		shutdown()
+
+/proc/run_tests()
+	GLOB.stnp_quirk_messages = stnp_build_quirk_messages()
+	GLOB.stnp_quirk_fields = stnp_build_quirk_fields()
+	var/datum/client_interface/uk = new
+	var/datum/client_interface/en = new
+	var/mob/uk_body = new
+	var/mob/en_body = new
+	uk_body.mock_client = uk
+	en_body.mock_client = en
+	assert_equal(stnp_uses_uk(uk_body), TRUE, "Ukrainian default")
+	assert_equal(en.prefs.set_stnp_interface_language("en", TRUE), TRUE, "legacy English import")
+	assert_equal(en.prefs.savefile.entries["stnp_interface_language"], "en", "account-level persistence")
+	assert_equal(en.prefs.set_stnp_interface_language("uk", TRUE), FALSE, "legacy never overrides the account")
+	assert_equal(en.prefs.set_stnp_interface_language(list("uk")), FALSE, "non-string rejected")
+	assert_equal(en.prefs.set_stnp_interface_language("RU"), FALSE, "unknown language rejected")
+
+	var/datum/stnp_localized_message/chat = stnp_quirk_message("Qdb32837602296886", "{#1} gets knocked out!", list("Alex"), span_warning("{#1}"))
+	assert_equal(stnp_render_message(uk_body, chat), span_warning("Alex знепритомнів!"), "Ukrainian listener")
+	assert_equal(stnp_render_message(en_body, chat), span_warning("Alex gets knocked out!"), "same event, English listener")
+	assert_equal(stnp_quirk_text(uk_body, "missing", "Count: {#1}", list("5")), "Count: 5", "missing translation fallback")
+	assert_equal(stnp_format_localized("{#2}: {#1}.", list("7", "{#1}")), "{#1}: 7.", "reordering without reparsing inserted values")
+	en.prefs.stnp_interface_language = "corrupt"
+	assert_equal(stnp_render_message(en_body, chat), span_warning("Alex gets knocked out!"), "corrupt locale fallback")
+	assert_equal(en.prefs.set_stnp_interface_language("uk"), TRUE, "switch without reconnecting")
+	assert_equal(stnp_render_message(en_body, chat), span_warning("Alex знепритомнів!"), "same recipient now Ukrainian")
+	var/mob/replacement = new
+	replacement.mock_client = en
+	assert_equal(stnp_uses_uk(replacement), TRUE, "replacement body reads the account")
+
+	var/datum/record/crew/record = new
+	var/original = "Patient speaks multiple languages."
+	record.stnp_quirk_medical_sources = list("notes" = list(original))
+	assert_equal(record.stnp_quirk_medical_text(uk_body, "notes", original) == original, FALSE, "Ukrainian reader")
+	assert_equal(uk.prefs.set_stnp_interface_language("en"), TRUE, "switch to English")
+	assert_equal(record.stnp_quirk_medical_text(uk_body, "notes", original), original, "English reader")
+	assert_equal(record.stnp_quirk_medical_text(replacement, "notes", "Staff note"), "Staff note", "manual note unchanged")
+	GLOB.stnp_player_ui_text = stnp_build_player_ui_text()
+	assert_equal(stnp_player_ui_text(uk_body, "Map: {#1}", list("Meta")), "Map: Meta", "EN status with untouched map name")
+	assert_equal(stnp_player_ui_text(replacement, "Map: {#1}", list("Meta")), "Мапа: Meta", "same status in UK")
+	assert_equal(stnp_player_ui_text(replacement, "Label outside catalog"), "Label outside catalog", "HUD fallback")
+	assert_equal(stnp_player_ui_variant("Stay in Body", null, TRUE), "Залишитися в тілі", "translated modal button label")
+	var/datum/client_interface/rejoined = new
+	rejoined.prefs.stnp_interface_language = uk.prefs.savefile.entries["stnp_interface_language"]
+	assert_equal(stnp_player_ui_text(rejoined, "Pre-Game"), "Pre-Game", "saved English profile on rejoin")
+	assert_equal(uk.prefs.savefile.save_calls, 1, "translation calls do not save preferences")
+	assert_equal(en.prefs.savefile.save_calls, 2, "only explicit language writes persist")

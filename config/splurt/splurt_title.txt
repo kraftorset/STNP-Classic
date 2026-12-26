@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta http-equiv="X-UA-Compatible" content="IE=edge">
+		<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+		<style type='text/css'>
+			@font-face {
+				font-family: "Fixedsys";
+				src: url("FixedsysExcelsior3.01Regular.ttf");
+				font-display: swap;
+			}
+			body,
+			html {
+				margin: 0;
+				overflow: hidden;
+				font-family: "Fixedsys", sans-serif;
+				text-align: center;
+				background-color: #000000;
+				padding-top: 5vmin;
+				-ms-user-select: none;
+				cursor: default;
+			}
+
+			img {
+				border-style: none;
+			}
+
+			.bg {
+				position: absolute;
+				width: auto;
+				height: 100vh;
+				min-width: 100vw;
+				min-height: 100vh;
+				top: 50%;
+				left: 50%;
+				transform: translate(-50%, -50%);
+				z-index: 0;
+			}
+
+			@media (min-aspect-ratio: 1293/719) {
+				.bg { width: 100vw; height: auto; }
+			}
+
+			.container_terminal {
+				position: absolute;
+				top: calc(90% - 3vmin);
+				left: calc(50% - 450px);
+				height: 3vmin;
+				width: 900px;
+				overflow: hidden;
+				box-sizing: border-box;
+				z-index: 1;
+			}
+
+			.terminal_text {
+				font-family: "Fixedsys", sans-serif;
+				font-weight: 500;
+				display: inline-block;
+				text-decoration: none;
+				width: 100%;
+				text-align: left;
+				color: #83c7e7;
+				text-shadow: 1px 0px black, -1px 0px black, 0px 1px black, 0px -1px black;
+				margin-right: 0;
+				margin-top: 0;
+				font-size: 2.2vmin;
+				letter-spacing: 1px;
+			}
+
+			.container_progress {
+				position: absolute;
+				box-sizing: border-box;
+				top: 90%;
+				left: calc(50% - 450px);
+				height: 72px;
+				width: 900px;
+				border: 4px solid #83c7e7;
+				padding: 4px;
+				background-color: #000000;
+			}
+
+			.progress_bar {
+				width: 0%;
+				height: 100%;
+				background-image: linear-gradient(to right, #265770, #90dafa);
+				background-position: center right;
+				background-color: #000000;
+			}
+
+			@keyframes fade_out {
+				to {
+					opacity: 0;
+				}
+			}
+
+			.fade_out {
+				animation: fade_out 2s both;
+			}
+
+			@font-face {
+				font-family: Marck;
+				src: url("MarckScript-Regular.ttf") format("truetype");
+			}
+			.journal {
+				position: absolute;
+				top: 3vmin;
+				left: 4vmin;
+				width: 71vmin;
+				height: 94vmin;
+				background: url("stnp_journal.png") center / 100% 100% no-repeat;
+				font: 4.4vmin/1.2 Marck, "Segoe Script", cursive;
+				color: #10244e;
+			}
+			.journal:before {
+				content: "";
+				position: absolute;
+				top: 2%;
+				bottom: 2%;
+				left: 7%;
+				right: 2%;
+				z-index: -1;
+				box-shadow: 0 1vmin 3vmin #000;
+			}
+			.signature {
+				position: absolute;
+				top: 25%;
+				width: 100%;
+				font-size: 3.65vmin;
+			}
+			.container_nav {
+				position: absolute;
+				top: 34%;
+				bottom: 5%;
+				left: 6%;
+				right: 3%;
+				overflow-y: auto;
+				text-align: left;
+				background: repeating-linear-gradient(transparent, transparent calc(3.75vmin - 1px), rgba(54, 102, 146, .26) calc(3.75vmin - 1px), rgba(54, 102, 146, .26) 3.75vmin);
+				background-position: 0 1.5vmin;
+			}
+			.menu_button {
+				display: table;
+				position: relative;
+				padding-left: 7vmin;
+				max-width: 100%;
+				box-sizing: border-box;
+				border: none;
+				outline: none;
+				color: #10244e;
+				text-decoration: none;
+				line-height: 7.5vmin;
+				word-wrap: break-word;
+				cursor: pointer;
+			}
+			.checked, .unchecked { color: #931d19; font-family: "Segoe UI Symbol", sans-serif; font-size: 3.6vmin; }
+			#character_slot { font-size: 3.5vmin; }
+			.container_notice {
+				position: absolute;
+				left: 77vmin;
+				right: 2vmin;
+				top: 4vmin;
+				color: white;
+				background: #101a26;
+				font: 2.4vmin/1.3 Arial, sans-serif;
+				word-wrap: break-word;
+			}
+			/* Nine children include the divider and eight actions. */
+			.menu_button:first-child:nth-last-child(n+9),
+			.menu_button:first-child:nth-last-child(n+9) ~ .menu_button {
+				font-size: 3.9vmin;
+				line-height: 5.6vmin;
+			}
+
+			.container_nav hr { display: none; }
+			.container_nav hr + .menu_button {
+				margin-top: 1.4vmin;
+				padding-top: 1.4vmin;
+				border-top: 3px double #986c54;
+				font-weight: bold;
+			}
+			.container_nav .menu_button:first-child {
+				color: #841518;
+				font-size: 5.2vmin;
+				font-weight: bold;
+				padding-right: 4vmin;
+				background: linear-gradient(97deg, transparent 3%, rgba(233,167,47,.48) 5%, rgba(237,178,61,.36) 90%, transparent 100%) left center / 100% 70% no-repeat;
+			}
+			.journal { z-index: 2; }
+			.journal:before { display: none; }
+			.container_nav { overflow-x: hidden; }
+			.menu_button:hover, .menu_button:focus, .menu_newpoll { color: #8a191a; }
+			.menu_button:after {
+				content: "";
+				position: absolute;
+				left: 6vmin;
+				right: 0;
+				bottom: 1vmin;
+				height: .45vmin;
+				border-bottom: 2px solid #9c2119;
+				border-radius: 50%;
+				transform: rotate(-2deg) scaleX(0);
+				transform-origin: left center;
+				transition: transform .35s ease-out;
+				pointer-events: none;
+			}
+			.menu_button:first-child:after {
+				top: .35vmin;
+				bottom: .35vmin;
+				right: 2vmin;
+				height: auto;
+				border: 2px solid #9c2119;
+				border-radius: 52% 47% 53% 45%;
+			}
+			.menu_button:hover:after, .menu_button:focus:after {
+				transform: rotate(-2deg) scaleX(1);
+			}
+			.menu_button:active { transform: rotate(-1deg); }
+			canvas.bg { pointer-events: none; }
+		</style>
+		<script>
+		// BYOND can navigate to its ready callback before DOMContentLoaded.
+		// Start once the actual menu exists, independently of document events.
+		function whenLobbyExists(start) {
+			var attempts = 0;
+			var timer = setInterval(function() {
+				if (document.querySelector(".journal") && document.querySelector("img.bg")) {
+					clearInterval(timer);
+					start();
+				} else if (++attempts >= 200) {
+					clearInterval(timer);
+				}
+			}, 50);
+		}
+		function placeLayer(photo, layer) {
+			// Match the cover crop explicitly. Legacy engines size canvas differently from img.
+			function resize() {
+				var scale = Math.max(document.documentElement.clientWidth / 1293, document.documentElement.clientHeight / 719);
+				layer.style.width = Math.ceil(1293 * scale) + "px";
+				layer.style.height = Math.ceil(719 * scale) + "px";
+			}
+			layer.style.zIndex = layer.id === "snow" ? "1" : "0";
+			photo.parentNode.insertBefore(layer, photo.nextSibling);
+			resize();
+			window.addEventListener("resize", resize);
+		}
+		whenLobbyExists(function () {
+			var photo = document.querySelector("img.bg");
+			var snow = document.createElement("canvas");
+			snow.width = 1293;
+			snow.height = 719;
+			snow.className = "bg";
+			var ctx = snow.getContext("2d");
+			if (!ctx) return;
+			snow.id = "snow";
+			placeLayer(photo, snow);
+			// Pane corners in source photo pixels. Use the same cover sizing as the photo.
+			function pane(left, right, top, bottom) {
+				ctx.moveTo(left, top);
+				ctx.lineTo(right, top - 8);
+				ctx.lineTo(right, bottom);
+				ctx.lineTo(left, bottom - 7);
+				ctx.closePath();
+			}
+			ctx.beginPath();
+			pane(42, 285, 72, 129);
+			pane(316, 600, 55, 118);
+			pane(628, 952, 41, 106);
+			pane(985, 1283, 25, 92);
+			pane(43, 285, 162, 468);
+			pane(318, 600, 153, 480);
+			pane(628, 950, 143, 490);
+			pane(984, 1276, 133, 501);
+			ctx.clip();
+			var flakes = [];
+			for (var i = 0; i < 420; i++) {
+				var near = i < 105;
+				flakes.push({ x: Math.random()*1293, y: Math.random()*515,
+					r: near ? 1.65 : 0.95, speed: near ? 43 : 21,
+					alpha: (near ? .48 : .24) + Math.random()*.22 });
+			}
+			var last = 0;
+			function draw() {
+				var now = Date.now();
+				if (now - last < 40) return;
+				var dt = Math.min(now - last, 100)/1000;
+				last = now;
+				ctx.clearRect(0, 0, 1293, 515);
+				ctx.fillStyle = "#eff7ff";
+				for (var j = 0; j < flakes.length; j++) {
+					var f = flakes[j];
+					f.y = (f.y + dt*f.speed) % 515;
+					f.x = (f.x + dt*f.speed*(.24 + .14*Math.sin(now/1700+j))) % 1293;
+					ctx.globalAlpha = f.alpha;
+					ctx.beginPath();
+					ctx.arc(f.x, f.y, f.r, 0, 2*Math.PI);
+					ctx.fill();
+				}
+			}
+			draw();
+			setInterval(draw, 45);
+		});
+		</script>
+
+	<script>
+		whenLobbyExists(function(){
+		var photo=document.querySelector('img.bg'), journal=document.querySelector('.journal');
+		var layer=document.createElement('canvas');
+		layer.width=1293;layer.height=719;layer.className='bg';
+		placeLayer(photo, layer);
+		var c=layer.getContext('2d');
+		var seed=71;
+		function random(){seed=seed*16807%2147483647;return seed/2147483647}
+		var flats=[];
+		[48,502,638,793,995,1149].forEach(function(base){
+		 for(var row=0;row<19;row++)for(var col=0;col<12;col++){
+		  if(random()>.27)continue;
+		  flats.push({x:base+col*11.5+(col>5?6:0),y:145+row*12.5-(base>980?9:0),w:3+random()*4,phase:random()*40,period:12+random()*34,tone:['#ffb467','#ffda99','#ffe8be','#add8ed'][Math.floor(random()*4)],level:random()})
+		 }
+		});
+		// Minutes of winter day in Kyiv, photo exposure, RGB haze, strength, occupancy.
+		var stops=[[0,.86,35,58,109,.27,.39],[300,.78,30,54,99,.28,.14],[420,1,106,134,187,.33,.34],[480,1.32,255,169,126,.54,.32],[600,1.75,180,216,246,.42,.09],[780,1.94,205,227,245,.45,.055],[930,1.58,255,204,151,.43,.21],[990,1.13,253,119,59,.58,.61],[1080,.96,79,79,152,.32,.8],[1230,.93,45,65,128,.29,.86],[1440,.86,35,58,109,.27,.39]];
+
+		function kyiv(){
+		 var d=new Date(), zones=['Europe/Kyiv','Europe/Kiev'];
+		 for(var n=0;n<zones.length;n++)try{
+		  var time=new Intl.DateTimeFormat('en-GB',{timeZone:zones[n],hour:'2-digit',minute:'2-digit',hour12:false}).format(d);
+		  var parts=time.match(/(\d+):(\d+)/);
+		  if(parts)return (+parts[1]%24)*60+Number(parts[2]);
+		 }catch(e){}
+		 // Legacy browsers without IANA timezone support.
+		 function lastSunday(month){
+		  var end=new Date(Date.UTC(d.getUTCFullYear(),month,0,1));
+		  return end.getTime()-86400000*end.getUTCDay();
+		 }
+		 var summer=d>=lastSunday(3)&&d<lastSunday(10);
+		 return (d.getUTCHours()*60+d.getUTCMinutes()+(summer?180:120))%1440;
+		}
+		var settings;
+		function change(){
+		 var m=kyiv(),i=1;
+		 while(stops[i][0]<=m)i++;
+		 var a=stops[i-1],b=stops[i];
+		 settings=a.map(function(v,k){return v+(b[k]-v)*(m-a[0])/(b[0]-a[0]);});
+		 photo.style.filter='brightness('+settings[1]+')';
+		 journal.style.filter='brightness('+(0.92+settings[1]*.06)+')';
+		 paint();
+		}
+		function paint(){
+		 var r=settings[2],g=settings[3],b=settings[4],strength=settings[5],occupancy=settings[6];
+		 var t=Date.now()/1000;
+		 c.clearRect(0,0,1293,719);c.save();
+		 c.beginPath();
+		 ;[[40,286,70,130],[314,601,56,119],[627,953,40,106],[984,1284,25,92],[41,287,161,466],[317,601,152,479],[627,951,143,490],[983,1278,132,500]].forEach(function(p){
+		 var l=p[0],h=p[1],y=p[2],z=p[3];
+		 c.moveTo(l,y);c.lineTo(h,y-10);c.lineTo(h,z);c.lineTo(l,z-6);c.closePath()
+		 });
+		 c.clip();
+		 // IE lacks CSS brightness. Blend daylight directly into the panes.
+		 if (!("filter" in photo.style) && settings[1] > 1) {
+		  c.fillStyle = "rgba(210,225,244," + (settings[1]-1)*.34 + ")";
+		  c.fillRect(0,0,1293,510);
+		 }
+		 var grad=c.createLinearGradient(0,0,0,500);
+		 grad.addColorStop(0,'rgba(41,56,99,.23)');
+		 grad.addColorStop(.48,'rgba('+r+','+g+','+b+','+strength*.39+')');
+		 grad.addColorStop(1,'rgba('+r+','+g+','+b+','+strength+')');
+		 c.fillStyle=grad;c.fillRect(0,0,1293,510);
+		 for(var k=0;k<flats.length;k++){
+		 var f=flats[k];
+		 var cycle=(t+f.phase)%f.period/f.period;
+		 var on=Math.min(1,Math.max(0,(occupancy*(.55+f.level*.55)-cycle)*22),cycle*26);
+		 c.globalAlpha=on*(1-(f.y-140)/335)*.92;
+		 c.fillStyle=c.shadowColor=f.tone;c.shadowBlur=7;
+		 c.fillRect(f.x,f.y,f.w,4);c.shadowBlur=0;
+		 c.fillRect(f.x,f.y,f.w*.4,4);
+		 }
+		 c.restore();
+		}
+
+		change();
+		setInterval(change,30000);
+		setInterval(paint, 125);
+		});
+		</script>
+	</head>
+	<body>

@@ -1,0 +1,323 @@
+// please don't use these defines outside of this file in order to ensure a unified framework. unless you have a really good reason to make them global, then whatever
+
+// these four are just text spans that furnish the TEXT itself with the appropriate CSS classes
+#define MAJOR_ANNOUNCEMENT_TITLE(string) ("<span class='major_announcement_title'>" + string + "</span>")
+#define SUBHEADER_ANNOUNCEMENT_TITLE(string) ("<span class='subheader_announcement_text'>" + string + "</span>")
+#define MAJOR_ANNOUNCEMENT_TEXT(string) ("<span class='major_announcement_text'>" + string + "</span>")
+#define MINOR_ANNOUNCEMENT_TITLE(string) ("<span class='minor_announcement_title'>" + string + "</span>")
+#define MINOR_ANNOUNCEMENT_TEXT(string) ("<span class='minor_announcement_text'>" + string + "</span>")
+
+#define ANNOUNCEMENT_HEADER(string) ("<span class='announcement_header'>" + string + "</span>")
+
+// these two are the ones that actually give the striped background
+#define CHAT_ALERT_DEFAULT_SPAN(string) ("<div class='chat_alert_default'>" + string + "</div>")
+#define CHAT_ALERT_COLORED_SPAN(color, string) ("<div class='chat_alert_" + color + "'>" + string + "</div>")
+
+#define ANNOUNCEMENT_COLORS list("default", "green", "blue", "pink", "yellow", "orange", "red", "purple")
+
+/**
+ * Make a big red text announcement to
+ *
+ * Formatted like:
+ *
+ * " Message from sender "
+ *
+ * " Title "
+ *
+ * " Text "
+ *
+ * Arguments
+ * * text - required, the text to announce
+ * * title - optional, the title of the announcement.
+ * * sound - optional, the sound played accompanying the announcement
+ * * type - optional, the type of the announcement, for some "preset" announcement templates. See __DEFINES/announcements.dm
+ * * sender_override - optional, modifies the sender of the announcement
+ * * has_important_message - is this message critical to the game (and should not be overridden by station traits), or not
+ * * players - a list of all players to send the message to. defaults to all players (not including new players)
+ * * encode_title - if TRUE, the title will be HTML encoded
+ * * encode_text - if TRUE, the text will be HTML encoded
+ */
+/proc/priority_announce(text, title = "", sound, type, sender_override, has_important_message = FALSE, list/mob/players = GLOB.player_list, encode_title = TRUE, encode_text = TRUE, color_override, uk_text, uk_title, uk_sender)
+	if(!text)
+		return
+
+	if(encode_title && title && length(title) > 0)
+		title = html_encode(title)
+	if(encode_text)
+		text = html_encode(text)
+		if(!length(text))
+			return
+
+	var/list/announcement_strings = list()
+
+	/* SPLURT EDIT REMOVAL BEGIN
+	if(!sound)
+		sound = SSstation.announcer.get_rand_alert_sound()
+	else if(SSstation.announcer.event_sounds[sound])
+		sound = SSstation.announcer.event_sounds[sound]
+	// SPLURT EDIT ADDITION - default announcer sounds for unset announcer keys
+	else if(GLOB.announcer_keys.Find(sound))
+		sound = SSstation.announcer.get_rand_alert_sound()
+	// SPLURT EDIT ADDITION END
+
+	SPLURT EDIT REMOVAL END */
+
+	var/header
+	switch(type)
+		if(ANNOUNCEMENT_TYPE_PRIORITY)
+			header = MAJOR_ANNOUNCEMENT_TITLE("Priority Announcement")
+			if(length(title) > 0)
+				header += SUBHEADER_ANNOUNCEMENT_TITLE(title)
+		if(ANNOUNCEMENT_TYPE_CAPTAIN)
+			header = MAJOR_ANNOUNCEMENT_TITLE("Captain's Announcement")
+			GLOB.news_network.submit_article(text, "Captain's Announcement", NEWSCASTER_STATION_ANNOUNCEMENTS, null)
+		if(ANNOUNCEMENT_TYPE_SYNDICATE)
+			header = MAJOR_ANNOUNCEMENT_TITLE("Syndicate Captain's Announcement")
+		else
+			header += generate_unique_announcement_header(title, sender_override)
+
+	announcement_strings += ANNOUNCEMENT_HEADER(header)
+
+	///If the announcer overrides alert messages, use that message.
+	if(SSstation.announcer.custom_alert_message && !has_important_message)
+		announcement_strings += MAJOR_ANNOUNCEMENT_TEXT(SSstation.announcer.custom_alert_message)
+	else
+		announcement_strings += MAJOR_ANNOUNCEMENT_TEXT(text)
+
+	var/finalized_announcement
+	if(color_override)
+		finalized_announcement = CHAT_ALERT_COLORED_SPAN(color_override, jointext(announcement_strings, ""))
+	else
+		finalized_announcement = CHAT_ALERT_DEFAULT_SPAN(jointext(announcement_strings, ""))
+
+	var/uk_announcement
+	if(uk_text || uk_title || uk_sender)
+		var/localized_title = uk_title ? (encode_title ? html_encode(uk_title) : uk_title) : title
+		var/localized_text = uk_text ? (encode_text ? html_encode(uk_text) : uk_text) : text
+		var/localized_header = header
+		if(!type)
+			localized_header = generate_unique_announcement_header(localized_title, uk_sender || sender_override, ukrainian = TRUE)
+		else if(type == ANNOUNCEMENT_TYPE_PRIORITY)
+			localized_header = MAJOR_ANNOUNCEMENT_TITLE("Термінове оголошення")
+			if(length(localized_title))
+				localized_header += SUBHEADER_ANNOUNCEMENT_TITLE(localized_title)
+		if(SSstation.announcer.custom_alert_message && !has_important_message)
+			localized_text = SSstation.announcer.custom_alert_message
+		var/localized_contents = ANNOUNCEMENT_HEADER(localized_header) + MAJOR_ANNOUNCEMENT_TEXT(localized_text)
+		uk_announcement = color_override ? CHAT_ALERT_COLORED_SPAN(color_override, localized_contents) : CHAT_ALERT_DEFAULT_SPAN(localized_contents)
+	dispatch_announcement_to_players(finalized_announcement, players, sound, uk_announcement = uk_announcement)
+
+	if(isnull(sender_override) && players == GLOB.player_list)
+		if(length(title) > 0)
+			GLOB.news_network.submit_article(title + "<br><br>" + text, "[command_name()]", NEWSCASTER_STATION_ANNOUNCEMENTS, null)
+		else
+			GLOB.news_network.submit_article(text, "[command_name()] Update", NEWSCASTER_STATION_ANNOUNCEMENTS, null)
+
+/**
+ * Print a report to all the communications consoles, and optionally send an announcement to players about it. This is used for the roundstart report, but can also be used for other reports in the future.
+ *
+ * * text - the text of the report to print
+ * * title - the title of the report, which is also the name of the printed paper.
+ * If null, defaults to "Classified [command_name()] Update"
+ * * announce - whether or not to send an announcement to players about the report being printed.
+ * Defaults to TRUE.
+ * * contains_advanced_html - whether or not the text contains advanced HTML that should be rendered on the paper.
+ * Advanced HTML (currently) only includes <img> tags, but may include other tags in the future.
+ * Do not allow player inputted reports to contain advanced HTML.
+ * Defaults to FALSE, which means only basic HTML will be rendered.
+ */
+/proc/print_command_report(text = "", title = null, announce = TRUE, contains_advanced_html = FALSE)
+	if(!title)
+		title = "Classified [command_name()] Update"
+
+	if(announce)
+		priority_announce(
+			text = "A report has been downloaded and printed out at all communications consoles.",
+			title = "Incoming Classified Message",
+			uk_title = "Вхідне таємне повідомлення",
+			uk_text = "Звіт завантажено й надруковано на всіх консолях зв’язку.",
+			sound = ANNOUNCER_COMMAND_REPORT, // SPLURT EDIT
+			has_important_message = TRUE,
+		)
+
+	var/datum/comm_message/message = new
+	message.title = title
+	message.content = text
+
+	GLOB.communications_controller.send_message(message, contains_advanced_html = contains_advanced_html)
+
+/**
+ * Sends a minor annoucement to players.
+ * Minor announcements are large text, with the title in red and message in white.
+ * Only mobs that can hear can see the announcements.
+ *
+ * message - the message contents of the announcement.
+ * title - the title of the announcement, which is often "who sent it".
+ * alert - whether this announcement is an alert, or just a notice. Only changes the sound that is played by default.
+ * html_encode - if TRUE, we will html encode our title and message before sending it, to prevent player input abuse.
+ * players - optional, a list mobs to send the announcement to. If unset, sends to all palyers.
+ * sound_override - optional, use the passed sound file instead of the default notice sounds.
+ * should_play_sound - Whether the notice sound should be played or not. This can also be a callback, if you only want mobs to hear the sound based off of specific criteria.
+ * color_override - optional, use the passed color instead of the default notice color.
+ */
+/proc/minor_announce(message, title = "Attention:", alert = FALSE, html_encode = TRUE, list/players, sound_override, should_play_sound = TRUE, color_override, uk_message)
+	if(!message)
+		return
+
+	var/uk_title = title == "Attention:" ? "Увага:" : title
+	if (html_encode)
+		title = html_encode(title)
+		message = html_encode(message)
+		uk_title = html_encode(uk_title)
+		if(!isnull(uk_message))
+			uk_message = html_encode(uk_message)
+
+	var/list/minor_announcement_strings = list()
+	if(title != null && title != "")
+		minor_announcement_strings += ANNOUNCEMENT_HEADER(MINOR_ANNOUNCEMENT_TITLE(title))
+	minor_announcement_strings += MINOR_ANNOUNCEMENT_TEXT(message)
+
+	var/finalized_announcement
+	if(color_override)
+		finalized_announcement = CHAT_ALERT_COLORED_SPAN(color_override, jointext(minor_announcement_strings, ""))
+	else
+		finalized_announcement = CHAT_ALERT_DEFAULT_SPAN(jointext(minor_announcement_strings, ""))
+
+	var/custom_sound = sound_override || (alert ? 'modular_skyrat/modules/alerts/sound/alerts/alert1.ogg' : 'sound/announcer/notice/notice2.ogg') // SKYRAT EDIT CHANGE - CUSTOM ANNOUNCEMENTS - Original: 'sound/announcer/notice/notice1.ogg'
+	var/uk_announcement
+	if(uk_title != title || !isnull(uk_message))
+		var/uk_contents = length(uk_title) ? ANNOUNCEMENT_HEADER(MINOR_ANNOUNCEMENT_TITLE(uk_title)) : ""
+		uk_contents += MINOR_ANNOUNCEMENT_TEXT(uk_message || message)
+		uk_announcement = color_override ? CHAT_ALERT_COLORED_SPAN(color_override, uk_contents) : CHAT_ALERT_DEFAULT_SPAN(uk_contents)
+	dispatch_announcement_to_players(finalized_announcement, players, custom_sound, should_play_sound, uk_announcement)
+
+/// Sends an announcement about the level changing to players. Uses the passed in datum and the subsystem's previous security level to generate the message.
+/proc/level_announce(datum/security_level/selected_level, previous_level_number)
+	var/current_level_number = selected_level.number_level
+	var/current_level_name = selected_level.name
+	var/current_level_color = selected_level.announcement_color
+	var/current_level_sound = selected_level.sound
+
+	var/title
+	var/message
+
+	if(current_level_number > previous_level_number)
+		title = "Attention! Security level elevated to [current_level_name]:"
+		message = selected_level.elevating_to_announcement
+	else
+		title = "Attention! Security level lowered to [current_level_name]:"
+		message = selected_level.lowering_to_announcement
+
+	var/list/level_announcement_strings = list()
+	level_announcement_strings += ANNOUNCEMENT_HEADER(MINOR_ANNOUNCEMENT_TITLE(title))
+	level_announcement_strings += MINOR_ANNOUNCEMENT_TEXT(message)
+
+	var/finalized_announcement = CHAT_ALERT_COLORED_SPAN(current_level_color, jointext(level_announcement_strings, ""))
+
+	var/level_name = stnp_player_ui_variant(current_level_name, null, TRUE)
+	var/uk_title = (current_level_number > previous_level_number) ? "Увага! Рівень тривоги підвищено до «[level_name]»:" : "Увага! Рівень тривоги знижено до «[level_name]»:"
+	var/uk_message = stnp_player_ui_variant(message, null, TRUE)
+	var/uk_contents = ANNOUNCEMENT_HEADER(MINOR_ANNOUNCEMENT_TITLE(uk_title)) + MINOR_ANNOUNCEMENT_TEXT(uk_message)
+	var/uk_announcement = CHAT_ALERT_COLORED_SPAN(current_level_color, uk_contents)
+	dispatch_announcement_to_players(finalized_announcement, GLOB.player_list, current_level_sound, uk_announcement = uk_announcement)
+
+/// Proc that just generates a custom header based on variables fed into `priority_announce()`
+/// Will return a string.
+/proc/generate_unique_announcement_header(title, sender_override, ukrainian = FALSE)
+	var/list/returnable_strings = list()
+	if(isnull(sender_override))
+		returnable_strings += MAJOR_ANNOUNCEMENT_TITLE((ukrainian ? "Повідомлення від [stnp_player_ui_variant(command_name(), null, TRUE)]" : "[command_name()] Update"))
+	else
+		returnable_strings += MAJOR_ANNOUNCEMENT_TITLE(sender_override)
+
+	if(length(title) > 0)
+		returnable_strings += SUBHEADER_ANNOUNCEMENT_TITLE(title)
+
+	return jointext(returnable_strings, "")
+
+/// Proc that just dispatches the announcement to our applicable audience. Only the announcement is a mandatory arg.
+/// `should_play_sound` can also be a callback, if you want to only play the sound to specific players.
+/proc/dispatch_announcement_to_players(announcement, list/players = GLOB.player_list, sound_override = null, should_play_sound = TRUE, uk_announcement)
+	// SKYRAT EDIT CHANGE BEGIN - CUSTOM ANNOUNCEMENTS
+	/* Original:
+
+	var/sound_to_play = !isnull(sound_override) ? sound_override : 'sound/announcer/notice/notice2.ogg'
+
+	var/datum/callback/should_play_sound_callback = astype(should_play_sound)
+
+	for(var/mob/target in players)
+		if(isnewplayer(target) || HAS_TRAIT(target, TRAIT_DEAF))
+			continue
+
+		to_chat(target, announcement)
+		if(!should_play_sound || (should_play_sound_callback && !should_play_sound_callback.Invoke(target)))
+			continue
+		if(target.client?.prefs.read_preference(/datum/preference/toggle/sound_announcements))
+			SEND_SOUND(target, sound(sound_to_play))
+	*/
+	// SPLUT EDIT CHANGE - announcer preferences
+	// I'm 100% sure this is very shitty but it works thanks
+
+	var/no_preferred_override = FALSE
+	for(var/datum/station_trait/trait in SSstation.station_traits)
+		// there is a trait we don't want
+		// they didnt bother making these subtypes so its gotta be stupid like this
+		if(istype(trait, /datum/station_trait/announcement_intern) || istype(trait, /datum/station_trait/announcement_medbot) || istype(trait, /datum/station_trait/announcement_dagoth)
+		)
+			no_preferred_override = TRUE
+			break
+
+	var/static/list/quiet_areas = typecacheof(typesof(/area/station/maintenance) + typesof(/area/space) + typesof(/area/station/commons/dorms))
+	for(var/mob/target in players)
+		// no redundant checks please
+		if(isnewplayer(target) || HAS_TRAIT(target, TRAIT_DEAF) || isnull(target.client))
+			continue
+
+		// ugly line but it do do dit
+		var/datum/centcom_announcer/preferred_announcer = GLOB.announcer_type_keys[target.client?.prefs.read_preference(/datum/preference/choiced/announcer)]
+		if(preferred_announcer && !no_preferred_override)
+			preferred_announcer = SSstation.announcers[preferred_announcer]
+		else
+			preferred_announcer = SSstation.announcer
+
+		var/computed_sound = sound_override
+		if(!computed_sound)
+			computed_sound = preferred_announcer.get_rand_alert_sound()
+		else if(preferred_announcer.event_sounds[computed_sound])
+			var/list/announcer_key = preferred_announcer.event_sounds[computed_sound]
+			computed_sound = pick(announcer_key)
+		else if(computed_sound == ANNOUNCER_COMMAND_REPORT)
+			computed_sound = preferred_announcer.get_rand_report_sound()
+		else if(computed_sound == ANNOUNCER_RANDOM_WELCOME)
+			computed_sound = preferred_announcer.get_rand_welcome_sound()
+
+		// couldnt find ANYTHING fallback please FALLBACK!!!
+		else if(GLOB.announcer_keys.Find(computed_sound) || computed_sound == ANNOUNCER_RANDOM_ALERT)
+			computed_sound = preferred_announcer.get_rand_alert_sound()
+
+		if(!isnull(computed_sound))
+			computed_sound = sound(computed_sound)
+
+		var/sound_to_play = !isnull(computed_sound) ? computed_sound : 'sound/announcer/notice/notice2.ogg'
+
+		if(target.client?.prefs.read_preference(/datum/preference/toggle/sound_announcements))
+			var/area/A = get_area(target)
+			if(is_type_in_typecache(A, quiet_areas)) //These areas don't hear it as loudly
+				target.playsound_local(get_turf(target), sound_to_play, 30, FALSE)
+			else
+				target.playsound_local(get_turf(target), sound_to_play, 70, FALSE)
+
+	// SPLUT EDIT CHANGE END
+		to_chat(target, uk_announcement && stnp_uses_uk(target) ? uk_announcement : announcement)
+	// SKYRAT EDIT CHANGE END - CUSTOM ANNOUNCEMENTS
+
+#undef MAJOR_ANNOUNCEMENT_TITLE
+#undef MAJOR_ANNOUNCEMENT_TEXT
+#undef MINOR_ANNOUNCEMENT_TITLE
+#undef MINOR_ANNOUNCEMENT_TEXT
+#undef CHAT_ALERT_DEFAULT_SPAN
+#undef CHAT_ALERT_COLORED_SPAN
+
+/// Round-start captures both versions before scheduling this callback.
+/proc/stnp_captain_announcement(english, ukrainian)
+	minor_announce(english, uk_message = ukrainian)

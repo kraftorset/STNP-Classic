@@ -1,0 +1,20 @@
+{
+	"windowed_dress": [
+		{
+			"type": "icon_state",
+			"icon_state": "windowed_dress_base",
+			"blend_mode": "overlay",
+			"color_ids": [
+				1
+			]
+		},
+		{
+			"type": "icon_state",
+			"icon_state": "collared_collar",
+			"blend_mode": "overlay",
+			"color_ids": [
+				2
+			]
+		}
+	]
+}

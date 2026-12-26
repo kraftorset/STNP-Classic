@@ -1,0 +1,1240 @@
+{
+  "boxed_message red_box": {
+    "refs": [
+      "code/modules/admin/verbs/adminpm.dm:762:dialog",
+      "modular_zubbers/code/modules/admin/verbs/admin.dm:16:dialog"
+    ],
+    "action": "exclude"
+  },
+  "table, th, td {border: 1px solid black;border-collapse: collapse;}": {
+    "refs": [
+      "code/modules/admin/admin_verbs.dm:658:html",
+      "code/modules/admin/verbs/mapping.dm:304:html",
+      "code/modules/admin/verbs/mapping.dm:326:html"
+    ],
+    "action": "exclude"
+  },
+  "body {zoom: {#0}%;}": {
+    "refs": [
+      "code/modules/admin/player_panel.dm:13:html",
+      "code/modules/admin/view_variables/view_variables.dm:148:html"
+    ],
+    "action": "exclude"
+  },
+  "\" : \"Not secret\"]": {
+    "refs": [
+      "code/modules/admin/sql_message_system.dm:540:html"
+    ],
+    "action": "manual",
+    "note": "Not secret → Відкрита"
+  },
+  ".mute-disabled { color: light-dark(blue, lightblue) } .mute-enabled { color: red }": {
+    "refs": [
+      "code/modules/admin/verbs/admingame.dm:24:html"
+    ],
+    "action": "exclude"
+  },
+  "DISPLAY_ERROR:": {
+    "refs": [
+      "code/modules/admin/view_variables/debug_variables.dm:39:html"
+    ],
+    "action": "translate",
+    "uk": "ПОМИЛКА ВІДОБРАЖЕННЯ:"
+  },
+  "NOW(), 1, 0) FROM {#0} AS q WHERE NOW()": {
+    "refs": [
+      "code/modules/admin/poll_management.dm:698:html"
+    ],
+    "action": "exclude"
+  },
+  "[applies_to_admins ? \"": {
+    "refs": [
+      "code/modules/admin/sql_ban_system.dm:858:html"
+    ],
+    "action": "exclude"
+  },
+  "[custom_asay_color ? \"": {
+    "refs": [
+      "code/modules/admin/verbs/adminsay.dm:25:html"
+    ],
+    "action": "exclude"
+  },
+  "[pagecount == page ? \"": {
+    "refs": [
+      "code/modules/admin/sql_ban_system.dm:783:html"
+    ],
+    "action": "exclude"
+  },
+  "[part.Join(\"": {
+    "refs": [
+      "code/modules/admin/verbs/mapping.dm:283:html"
+    ],
+    "action": "exclude"
+  },
+  "[parts.Join(\"": {
+    "refs": [
+      "code/modules/admin/check_antagonists.dm:49:html"
+    ],
+    "action": "exclude"
+  },
+  "[secret ? \"": {
+    "refs": [
+      "code/modules/admin/sql_message_system.dm:540:html"
+    ],
+    "action": "manual",
+    "note": "Secret → Таємна"
+  },
+  "c_tag match for cameras at {#0} and {#1} - c_tag is {#2}": {
+    "refs": [
+      "code/modules/admin/verbs/mapping.dm:47:html"
+    ],
+    "action": "translate",
+    "uk": "Камери в точках {#0} і {#1} мають однаковий c_tag — {#2}"
+  },
+  "invalid path element {#0}{#1}] for list traversal (expected a list)": {
+    "refs": [
+      "code/modules/admin/verbs/lua/lua_editor.dm:117:dialog"
+    ],
+    "action": "manual",
+    "note": "Хибний елемент шляху \\[[path_list]] під час обходу списку (очікувався список)"
+  },
+  "invalid table key {#0}{#1}] for function call (expected text, num, path, list, or ref, got {#2})": {
+    "refs": [
+      "code/modules/admin/verbs/lua/lua_editor.dm:219:dialog"
+    ],
+    "action": "manual",
+    "note": "Хибний ключ таблиці \\[[key]] для виклику функції (очікувався текст, число, шлях, список або посилання, отримано [key_variant])"
+  },
+  "invalid value {#0}{#1}] for function call (expected list or function)": {
+    "refs": [
+      "code/modules/admin/verbs/lua/lua_editor.dm:227:dialog"
+    ],
+    "action": "manual",
+    "note": "Хибне значення \\[[value]] для виклику функції (очікувався список або функція)"
+  },
+  "{#0} | {#1} | Round {#2} | {#3}[secret ? \" |": {
+    "refs": [
+      "code/modules/admin/sql_message_system.dm:527:html"
+    ],
+    "action": "manual",
+    "note": "У заголовку запису замінити Round на Раунд, Secret на Таємна, Living Playtime на Час гри за живих персонажів."
+  },
+  "{#0}/[job.total_positions": {
+    "refs": [
+      "code/modules/admin/verbs/admingame.dm:408:html"
+    ],
+    "action": "manual",
+    "note": "(unlimited) → (без обмежень)"
+  },
+  "{#0}] detected in string, process as variables?": {
+    "refs": [
+      "code/modules/admin/view_variables/modify_variables.dm:12:dialog"
+    ],
+    "action": "manual",
+    "note": "У рядку виявлено \\[]. Обробити їх як змінні?"
+  },
+  "{hideDropdown();}, 150)": {
+    "refs": [
+      "code/modules/admin/view_variables/view_variables.dm:273:html"
+    ],
+    "action": "exclude"
+  },
+  "Name": {
+    "refs": [
+      "code/modules/admin/admin_verbs.dm:422:dialog",
+      "code/modules/admin/admin_verbs.dm:633:html",
+      "code/modules/admin/verbs/list_exposer.dm:35:html",
+      "code/modules/admin/verbs/list_exposer.dm:48:html",
+      "code/modules/admin/verbs/mapping.dm:297:html",
+      "code/modules/admin/verbs/mapping.dm:319:html",
+      "tgui/packages/tgui/interfaces/ZubbersStoryteller.tsx:227:tgui",
+      "tgui/packages/tgui/interfaces/ZubbersStoryteller.tsx:345:tgui"
+    ],
+    "action": "translate",
+    "uk": "Назва",
+    "variants": {
+      "code/modules/admin/verbs/list_exposer.dm:35:html": "Ім’я",
+      "code/modules/admin/verbs/list_exposer.dm:48:html": "Ім’я"
+    }
+  },
+  "Open": {
+    "refs": [
+      "code/modules/admin/verbs/getlogs.dm:17:dialog",
+      "code/modules/admin/verbs/adminhelp.dm:627:html",
+      "tgui/packages/tgui/interfaces/CircuitAdminPanel.tsx:63:tgui"
+    ],
+    "action": "translate",
+    "uk": "Відкрити"
+  },
+  "Title": {
+    "refs": [
+      "code/modules/admin/verbs/secrets.dm:491:dialog",
+      "tgui/packages/tgui/interfaces/PaintingAdminPanel.tsx:150:tgui"
+    ],
+    "action": "translate",
+    "uk": "Назва",
+    "variants": {
+      "code/modules/admin/verbs/secrets.dm:491:dialog": "Затримка між замовленнями"
+    }
+  },
+  "Type": {
+    "refs": [
+      "code/modules/admin/view_variables/get_variables.dm:158:dialog",
+      "code/modules/admin/view_variables/get_variables.dm:282:dialog",
+      "code/modules/admin/verbs/mapping.dm:297:html",
+      "code/modules/admin/verbs/mapping.dm:319:html"
+    ],
+    "action": "translate",
+    "uk": "Тип"
+  },
+  "View": {
+    "refs": [
+      "code/modules/admin/verbs/getlogs.dm:17:dialog",
+      "code/modules/admin/verbs/mapping.dm:87:html"
+    ],
+    "action": "translate",
+    "uk": "Переглянути"
+  },
+  "Amount": {
+    "refs": [
+      "code/modules/admin/verbs/mapping.dm:297:html",
+      "code/modules/admin/verbs/mapping.dm:319:html"
+    ],
+    "action": "translate",
+    "uk": "Кількість"
+  },
+  "Custom": {
+    "refs": [
+      "code/modules/admin/verbs/maprotation.dm:23:dialog",
+      "code/modules/admin/verbs/admingame.dm:413:html"
+    ],
+    "action": "translate",
+    "uk": "Задати вручну"
+  },
+  "Dead": {
+    "refs": [
+      "code/modules/admin/topic.dm:726:html"
+    ],
+    "action": "translate",
+    "uk": "Мертвий"
+  },
+  "Play": {
+    "refs": [
+      "code/modules/admin/verbs/jukebox_moderation.dm:46:dialog"
+    ],
+    "action": "translate",
+    "uk": "Відтворити"
+  },
+  "Track": {
+    "refs": [
+      "tgui/packages/tgui/interfaces/ZubbersStoryteller.tsx:155:tgui",
+      "tgui/packages/tgui/interfaces/ZubbersStoryteller.tsx:228:tgui"
+    ],
+    "action": "translate",
+    "uk": "Категорія подій"
+  },
+  "Key": {
+    "refs": [
+      "code/modules/admin/verbs/admingame.dm:282:dialog",
+      "code/modules/admin/view_variables/modify_variables.dm:183:dialog"
+    ],
+    "action": "translate",
+    "uk": "Ключ",
+    "variants": {
+      "code/modules/admin/verbs/admingame.dm:282:dialog": "Логін гравця"
+    }
+  },
+  "Yield": {
+    "refs": [
+      "code/modules/admin/verbs/debug.dm:91:dialog"
+    ],
+    "action": "translate",
+    "uk": "Виконувати поетапно"
+  },
+  "FLW": {
+    "refs": [
+      "code/modules/admin/check_antagonists.dm:33:html",
+      "code/modules/admin/player_panel.dm:96:html",
+      "code/modules/admin/verbs/admingame.dm:85:html"
+    ],
+    "action": "translate",
+    "uk": "Стежити"
+  },
+  "Follow": {
+    "refs": [
+      "tgui/packages/tgui/interfaces/AdminFax.tsx:63:tgui",
+      "tgui/packages/tgui/interfaces/CircuitAdminPanel.tsx:60:tgui"
+    ],
+    "action": "translate",
+    "uk": "Стежити"
+  },
+  "Name:": {
+    "refs": [
+      "tgui/packages/tgui/interfaces/SpawnPanel/CreateObjectSettings.tsx:370:tgui"
+    ],
+    "action": "translate",
+    "uk": "Назва:"
+  },
+  "ON": {
+    "refs": [
+      "code/modules/admin/verbs/server.dm:162:dialog",
+      "code/modules/admin/verbs/admingame.dm:513:html"
+    ],
+    "action": "translate",
+    "uk": "УВІМК."
+  },
+  "Volume:": {
+    "refs": [
+      "code/modules/admin/sound_emitter.dm:67:html"
+    ],
+    "action": "translate",
+    "uk": "Гучність:"
+  },
+  "Admin rank DB Sync blocked: Advanced ProcCall detected.": {
+    "refs": [
+      "code/modules/admin/admin_ranks.dm:343:dialog",
+      "code/modules/admin/admin_ranks.dm:387:dialog",
+      "code/modules/admin/admin_ranks.dm:405:dialog"
+    ],
+    "action": "translate",
+    "uk": "Синхронізацію рангів адміністрації з БД заблоковано через виявлений виклик Advanced ProcCall."
+  },
+  "Num": {
+    "refs": [
+      "code/modules/admin/topic.dm:1111:dialog",
+      "code/modules/admin/topic.dm:1117:dialog",
+      "code/modules/admin/view_variables/get_variables.dm:131:dialog"
+    ],
+    "action": "translate",
+    "uk": "Число"
+  },
+  "PP": {
+    "refs": [
+      "code/modules/admin/player_panel.dm:87:html"
+    ],
+    "action": "translate",
+    "uk": "Панель гравця"
+  },
+  "Puzzgrid": {
+    "refs": [
+      "code/modules/admin/smites/puzzgrid.dm:9:dialog",
+      "code/modules/admin/smites/puzzgrid.dm:13:dialog",
+      "code/modules/admin/smites/puzzgrid.dm:3:name"
+    ],
+    "action": "keep"
+  },
+  "SM": {
+    "refs": [
+      "code/modules/admin/player_panel.dm:95:html",
+      "code/modules/admin/verbs/admingame.dm:82:html"
+    ],
+    "action": "translate",
+    "uk": "Тихе повідомлення"
+  },
+  "Summon Magic": {
+    "refs": [
+      "tgui/packages/tgui/interfaces/Secrets.jsx:392:tgui"
+    ],
+    "action": "translate",
+    "uk": "Закликати магію"
+  },
+  "TP": {
+    "refs": [
+      "code/modules/admin/player_panel.dm:91:html",
+      "code/modules/admin/verbs/admingame.dm:75:html"
+    ],
+    "action": "translate",
+    "uk": "Панель зрадника"
+  },
+  "Var": {
+    "refs": [
+      "code/modules/admin/view_variables/mass_edit_variables.dm:30:dialog",
+      "code/modules/admin/view_variables/modify_variables.dm:136:dialog",
+      "code/modules/admin/view_variables/modify_variables.dm:313:dialog"
+    ],
+    "action": "translate",
+    "uk": "Змінна"
+  },
+  "{#0} non-holder clicked on a statclick! ({#1})": {
+    "refs": [
+      "code/modules/admin/verbs/SDQL2/SDQL_2.dm:1213:dialog",
+      "code/modules/admin/verbs/SDQL2/SDQL_2.dm:1221:dialog",
+      "code/modules/admin/verbs/SDQL2/SDQL_2.dm:1232:dialog"
+    ],
+    "action": "translate",
+    "uk": "Користувач {#0} без прав адміністратора натиснув на елемент панелі стану! ({#1})"
+  },
+  "/alist ({#0})": {
+    "refs": [
+      "code/modules/admin/view_variables/debug_variables.dm:78:html",
+      "code/modules/admin/view_variables/debug_variables.dm:79:html"
+    ],
+    "action": "keep"
+  },
+  "/list ({#0})": {
+    "refs": [
+      "code/modules/admin/view_variables/debug_variables.dm:102:html",
+      "code/modules/admin/view_variables/debug_variables.dm:103:html"
+    ],
+    "action": "keep"
+  },
+  "BP": {
+    "refs": [
+      "code/modules/admin/player_panel.dm:93:html",
+      "code/modules/admin/verbs/admingame.dm:80:html"
+    ],
+    "action": "translate",
+    "uk": "Панель кіборга"
+  },
+  "Bluespace Artillery firing protocols have been {#0}": {
+    "refs": [
+      "modular_skyrat/modules/bsa_overhaul/code/admin_verb.dm:3:dialog"
+    ],
+    "action": "manual",
+    "note": "Протоколи стрільби блюспейс-артилерії {#0}. unlocked → розблоковано, locked → заблоковано"
+  },
+  "Central command has responded to your request for a CODE {#0} Emergency Response Team and have confirmed one to be enroute.": {
+    "refs": [
+      "code/modules/admin/verbs/ert.dm:268:dialog"
+    ],
+    "action": "translate",
+    "uk": "Центральне командування отримало ваш запит на групу швидкого реагування за кодом {#0} і підтвердило, що група вже в дорозі."
+  },
+  "Discord": {
+    "refs": [
+      "tgui/packages/tgui/interfaces/PlayerPanel.tsx:1040:tgui"
+    ],
+    "action": "keep"
+  },
+  "John Doe": {
+    "refs": [
+      "code/modules/admin/verbs/admin_newscaster.dm:240:dialog"
+    ],
+    "action": "translate",
+    "uk": "Джон Доу"
+  },
+  "NULL": {
+    "refs": [
+      "code/modules/admin/sql_ban_system.dm:1106:detail",
+      "code/modules/admin/sql_ban_system.dm:1110:detail"
+    ],
+    "action": "keep"
+  },
+  "Retcon": {
+    "refs": [
+      "code/modules/admin/smites/retcon.dm:9:dialog",
+      "code/modules/admin/smites/retcon.dm:2:name"
+    ],
+    "action": "translate",
+    "uk": "Стерти з історії"
+  },
+  "key": {
+    "refs": [
+      "code/modules/admin/IsBanned.dm:107:dialog"
+    ],
+    "action": "keep"
+  },
+  "%STATION%": {
+    "refs": [
+      "code/modules/admin/verbs/secrets.dm:734:dialog"
+    ],
+    "action": "keep"
+  },
+  "(SHUFFLE)": {
+    "refs": [
+      "code/modules/admin/view_variables/modify_variables.dm:136:dialog"
+    ],
+    "action": "translate",
+    "uk": "(ПЕРЕМІШАТИ)"
+  },
+  ", Med:": {
+    "refs": [
+      "tgui/packages/tgui/interfaces/ZubbersStoryteller.tsx:119:tgui"
+    ],
+    "action": "translate",
+    "uk": ", Мед.:"
+  },
+  ", jointext(to_chat_message,": {
+    "refs": [
+      "code/modules/admin/verbs/playsound.dm:152:dialog"
+    ],
+    "action": "exclude"
+  },
+  ", list(": {
+    "refs": [
+      "code/modules/admin/view_variables/mass_edit_variables.dm:144:dialog"
+    ],
+    "action": "exclude"
+  },
+  "/datum/...": {
+    "refs": [
+      "tgui/packages/tgui/interfaces/AdminVerbPanel.tsx:690:tgui"
+    ],
+    "action": "keep"
+  },
+  "/list ({#0}) {#1}": {
+    "refs": [
+      "code/modules/admin/view_variables/debug_variables.dm:26:html"
+    ],
+    "action": "keep"
+  },
+  ":B:erforate": {
+    "refs": [
+      "code/modules/admin/smites/berforate.dm:3:name"
+    ],
+    "action": "translate",
+    "uk": ":B:ерфорація"
+  },
+  ":B:loodless": {
+    "refs": [
+      "code/modules/admin/smites/bloodless.dm:3:name"
+    ],
+    "action": "translate",
+    "uk": ":B:ез крові"
+  },
+  "============! MAD GHOSTS ZONE !============": {
+    "refs": [
+      "code/modules/admin/verbs/admingame.dm:516:html"
+    ],
+    "action": "translate",
+    "uk": "============! ЗОНА СКАЖЕНИХ ПРИВИДІВ !============"
+  },
+  "ABORT-ABORT-ABORT": {
+    "refs": [
+      "code/modules/admin/verbs/fps.dm:10:dialog"
+    ],
+    "action": "translate",
+    "uk": "СКАСУВАТИ! СКАСУВАТИ! СКАСУВАТИ!"
+  },
+  "ADMIN-ABUSE": {
+    "refs": [
+      "code/modules/admin/view_variables/topic_basic.dm:79:dialog"
+    ],
+    "action": "translate",
+    "uk": "ЗЛОВЖИВАННЯ АДМІНПРАВАМИ"
+  },
+  "ADMIN: {#0} {#1}: {#2} {#3} {#4}": {
+    "refs": [
+      "modular_skyrat/modules/admin/code/loud_say.dm:15:dialog"
+    ],
+    "action": "translate",
+    "uk": "АДМІН: {#0} {#1}: {#2} {#3} {#4}"
+  },
+  "AFKers": {
+    "refs": [
+      "code/modules/admin/player_panel.dm:205:html"
+    ],
+    "action": "translate",
+    "uk": "Гравці в режимі AFK"
+  },
+  "Admin Reload blocked: Advanced ProcCall detected.": {
+    "refs": [
+      "code/modules/admin/admin_ranks.dm:141:dialog"
+    ],
+    "action": "translate",
+    "uk": "Перезавантаження списку адміністраторів заблоковано через виявлений виклик Advanced ProcCall."
+  },
+  "CID:": {
+    "refs": [
+      "code/modules/admin/sql_ban_system.dm:232:html"
+    ],
+    "action": "keep"
+  },
+  "Center Template.": {
+    "refs": [
+      "code/modules/admin/verbs/map_template_loadverb.dm:14:dialog"
+    ],
+    "action": "translate",
+    "uk": "Розмістити шаблон по центру."
+  },
+  "Chinese Cartoons! (DANGEROUS: no going back, also fuck you)": {
+    "refs": [
+      "tgui/packages/tgui/interfaces/Secrets.jsx:546:tgui"
+    ],
+    "action": "translate",
+    "uk": "Китайські мультики! (НЕБЕЗПЕЧНО! Назад дороги немає. І ще — пішов ти.)"
+  },
+  "Credit yourself for requesting this song? (will show up as {#0})": {
+    "refs": [
+      "code/modules/admin/verbs/request_internet_sound.dm:15:dialog"
+    ],
+    "action": "translate",
+    "uk": "Вказати, що ви замовили цю пісню? Вас буде підписано як {#0}."
+  },
+  "Deleting {#0} will make it unrecoverable this round. Are you sure?": {
+    "refs": [
+      "code/modules/transport/admin.dm:59:dialog"
+    ],
+    "action": "translate",
+    "uk": "Після видалення відновити {#0} у цьому раунді буде неможливо. Продовжити?"
+  },
+  "Despite completely failing the puzzle, through unbelievable luck, {#0} manages to break out anyway!": {
+    "refs": [
+      "code/modules/admin/smites/puzzgrid.dm:104:dialog"
+    ],
+    "action": "translate",
+    "uk": "Хоча головоломку так і не розв’язано, завдяки неймовірному везінню {#0} усе ж виривається на волю!"
+  },
+  "Forcesay": {
+    "refs": [
+      "code/modules/admin/verbs/admingame.dm:173:html"
+    ],
+    "action": "translate",
+    "uk": "Змусити сказати"
+  },
+  "Get": {
+    "refs": [
+      "code/modules/admin/verbs/admingame.dm:129:html"
+    ],
+    "action": "translate",
+    "uk": "Перемістити до себе"
+  },
+  "Hoooo lad what happen?": {
+    "refs": [
+      "code/modules/admin/verbs/debug.dm:82:dialog"
+    ],
+    "action": "translate",
+    "uk": "Ого, друже, що сталося?"
+  },
+  "IP:": {
+    "refs": [
+      "code/modules/admin/sql_ban_system.dm:228:html"
+    ],
+    "action": "keep"
+  },
+  "Investigate what?": {
+    "refs": [
+      "code/modules/admin/admin_investigate.dm:49:dialog"
+    ],
+    "action": "translate",
+    "uk": "Що розслідувати?"
+  },
+  "JMP": {
+    "refs": [
+      "tgui/packages/tgui/interfaces/ShuttleManipulator.jsx:50:tgui"
+    ],
+    "action": "translate",
+    "uk": "Перейти"
+  },
+  "Latejoin Chance": {
+    "refs": [
+      "tgui/packages/tgui/interfaces/DynamicAdmin.tsx:350:tgui"
+    ],
+    "action": "translate",
+    "uk": "Шанс пізнього приєднання"
+  },
+  "Lightning Bolt (Instant Death)": {
+    "refs": [
+      "modular_zubbers/code/modules/admin/smites/lightning.dm:3:name"
+    ],
+    "action": "translate",
+    "uk": "Удар блискавки (миттєва смерть)"
+  },
+  "LocalNarrate: {#0} at {#1}: {#2}": {
+    "refs": [
+      "code/modules/admin/verbs/adminevents.dm:92:dialog"
+    ],
+    "action": "translate",
+    "uk": "Локальна оповідь від {#0} у точці {#1}: {#2}"
+  },
+  "Loopy McLoopface": {
+    "refs": [
+      "code/modules/admin/smites/rod.dm:7:dialog"
+    ],
+    "action": "translate",
+    "uk": "Петля Петлячук"
+  },
+  "Lua": {
+    "refs": [
+      "code/modules/admin/verbs/lua/lua_editor.dm:170:dialog"
+    ],
+    "action": "keep"
+  },
+  "M.Pop": {
+    "refs": [
+      "tgui/packages/tgui/interfaces/ZubbersStoryteller.tsx:351:tgui"
+    ],
+    "action": "translate",
+    "uk": "Мін. гравців"
+  },
+  "MHELP": {
+    "refs": [
+      "modular_skyrat/master_files/code/modules/admin/admin.dm:33:html"
+    ],
+    "action": "translate",
+    "uk": "Передати менторам"
+  },
+  "MMM": {
+    "refs": [
+      "code/modules/admin/verbs/panicbunker.dm:12:dialog"
+    ],
+    "action": "translate",
+    "uk": "Повідомлення під час входу"
+  },
+  "Make this mob a minion of a mob in your tile? (If you don't do this you will need to use the befriend proc)": {
+    "refs": [
+      "code/datums/ai/basic_mobs/admin_ai_templates.dm:380:dialog"
+    ],
+    "action": "translate",
+    "uk": "Зробити цього моба поплічником моба на вашій клітинці? Інакше доведеться викликати процедуру befriend."
+  },
+  "Melee Cooldown": {
+    "refs": [
+      "code/modules/admin/admin_verbs.dm:382:dialog"
+    ],
+    "action": "translate",
+    "uk": "Інтервал між ударами в ближньому бою"
+  },
+  "Nanotrasen Anti-Sudden Sleep Disorder Agency": {
+    "refs": [
+      "modular_skyrat/modules/cryosleep/code/admin.dm:11:html"
+    ],
+    "action": "translate",
+    "uk": "Агентство Nanotrasen з протидії синдрому раптового засинання"
+  },
+  "No such shuttle as '{#0}' exists, using default.": {
+    "refs": [
+      "code/modules/admin/verbs/maprotation.dm:89:dialog"
+    ],
+    "action": "translate",
+    "uk": "Шатла «{#0}» немає. Використано стандартний шатл."
+  },
+  "POPUP": {
+    "refs": [
+      "code/modules/admin/verbs/adminhelp.dm:397:html"
+    ],
+    "action": "translate",
+    "uk": "Спливне вікно"
+  },
+  "Please confirm you want to ask all antagonist enabled players to submit an OPFOR?": {
+    "refs": [
+      "modular_skyrat/modules/opposing_force/code/admin_procs.dm:2:dialog"
+    ],
+    "action": "translate",
+    "uk": "Запропонувати всім гравцям, які дозволили ролі антагоністів, подати заявку OPFOR?"
+  },
+  "REJT": {
+    "refs": [
+      "code/modules/admin/verbs/adminhelp.dm:404:html"
+    ],
+    "action": "translate",
+    "uk": "Відхилити"
+  },
+  "RSLVE": {
+    "refs": [
+      "code/modules/admin/verbs/adminhelp.dm:407:html"
+    ],
+    "action": "translate",
+    "uk": "Закрити як вирішене"
+  },
+  "Reschedule": {
+    "refs": [
+      "tgui/packages/tgui/interfaces/ZubbersStoryteller.tsx:269:tgui"
+    ],
+    "action": "translate",
+    "uk": "Перепланувати"
+  },
+  "SDQL2": {
+    "refs": [
+      "code/modules/admin/verbs/SDQL2/SDQL_2.dm:200:dialog"
+    ],
+    "action": "keep"
+  },
+  "SET ALL MEASURES:": {
+    "refs": [
+      "code/modules/admin/verbs/admingame.dm:513:html"
+    ],
+    "action": "translate",
+    "uk": "УСІ ЗАХОДИ ПРОТИДІЇ ЗАТРИМКАМ:"
+  },
+  "SKILLS": {
+    "refs": [
+      "code/modules/admin/verbs/admingame.dm:76:html"
+    ],
+    "action": "translate",
+    "uk": "НАВИЧКИ"
+  },
+  "SKIPPED {#0}On centcom Z-level{#1}: {#2} living players|{#3} living drones|": {
+    "refs": [
+      "code/modules/admin/check_antagonists.dm:175:html"
+    ],
+    "action": "translate",
+    "uk": "ПРОПУЩЕНО {#0}На Z-рівні ЦК{#1}: живих гравців — {#2} | активних дронів — {#3} |"
+  },
+  "SOMETHING SILICON {#0}'s laws:": {
+    "refs": [
+      "code/modules/admin/verbs/list_exposer.dm:80:html"
+    ],
+    "action": "translate",
+    "uk": "Закони невідомої кремнієвої істоти {#0}:"
+  },
+  "SOOC: {#0}: {#1}": {
+    "refs": [
+      "modular_skyrat/modules/admin/code/sooc.dm:89:dialog"
+    ],
+    "action": "keep"
+  },
+  "SPAWN": {
+    "refs": [
+      "tgui/packages/tgui/interfaces/SpawnPanel/CreateObjectSettings.tsx:468:tgui"
+    ],
+    "action": "translate",
+    "uk": "СТВОРИТИ"
+  },
+  "SYNDICATE: {#0} {#1}: {#2}": {
+    "refs": [
+      "code/modules/admin/verbs/pray.dm:69:dialog"
+    ],
+    "action": "translate",
+    "uk": "СИНДИКАТ: {#0} {#1}: {#2}"
+  },
+  "Send Shuttle Back": {
+    "refs": [
+      "tgui/packages/tgui/interfaces/Secrets.jsx:423:tgui"
+    ],
+    "action": "translate",
+    "uk": "Відправити шатл назад"
+  },
+  "Should the interview system be enabled? (Allows players to connect under the hour limit and force them to be manually approved to play)": {
+    "refs": [
+      "code/modules/admin/verbs/panicbunker.dm:17:dialog"
+    ],
+    "action": "translate",
+    "uk": "Увімкнути співбесіди? Гравці, які ще не набрали потрібної кількості годин, зможуть підключитися, але для гри їм знадобиться схвалення адміністратора."
+  },
+  "SubtleMessage ({#0}): {#1} -> {#2} : {#3}": {
+    "refs": [
+      "modular_zubbers/code/modules/admin/player_panel.dm:242:dialog"
+    ],
+    "action": "translate",
+    "uk": "Тихе повідомлення ({#0}): {#1} -> {#2} : {#3}"
+  },
+  "SubtleMessage: {#0} -> {#1} : {#2}": {
+    "refs": [
+      "code/modules/admin/verbs/adminevents.dm:18:dialog"
+    ],
+    "action": "translate",
+    "uk": "Тихе повідомлення: {#0} -> {#1} : {#2}"
+  },
+  "THERE CAN ONLY BE-": {
+    "refs": [
+      "tgui/packages/tgui/interfaces/Secrets.jsx:370:tgui"
+    ],
+    "action": "translate",
+    "uk": "ЗАЛИШИТИСЯ МОЖЕ ЛИШЕ—"
+  },
+  "Team has members left, remove them first and make sure you know what you're doing.": {
+    "refs": [
+      "code/modules/admin/team_panel.dm:131:dialog"
+    ],
+    "action": "translate",
+    "uk": "У команді ще є учасники. Спочатку вилучіть їх і переконайтеся, що розумієте наслідки."
+  },
+  "The emergency shuttle will reach its destination in {#0}.": {
+    "refs": [
+      "code/modules/admin/topic.dm:128:dialog"
+    ],
+    "action": "translate",
+    "uk": "Евакуаційний шатл прибуде до місця призначення через {#0}."
+  },
+  "The floor is lava! (DANGEROUS: extremely lame)": {
+    "refs": [
+      "tgui/packages/tgui/interfaces/Secrets.jsx:535:tgui"
+    ],
+    "action": "translate",
+    "uk": "Підлога — це лава! (НЕБЕЗПЕЧНО! Неймовірно нудно.)"
+  },
+  "There will{#0} be an AI Triumvirate at round start.": {
+    "refs": [
+      "code/modules/admin/verbs/ai_triumvirate.dm:46:dialog"
+    ],
+    "action": "manual",
+    "note": "GLOB.triple_ai_controller істинне → На початку раунду буде тріумвірат ШІ. Інакше → На початку раунду не буде тріумвірату ШІ."
+  },
+  "This is going to be a laugh riot.": {
+    "refs": [
+      "code/modules/admin/fun_balloon.dm:3:detail"
+    ],
+    "action": "translate",
+    "uk": "Оце зараз посміємося!"
+  },
+  "Thunderdome Observer": {
+    "refs": [
+      "code/modules/admin/verbs/admingame.dm:178:html"
+    ],
+    "action": "translate",
+    "uk": "Спостерігач Громового купола"
+  },
+  "Toggle preview icons on hovering": {
+    "refs": [
+      "tgui/packages/tgui/interfaces/SpawnPanel/CreateObject.tsx:373:tgui"
+    ],
+    "action": "translate",
+    "uk": "Показувати або приховувати значки попереднього перегляду при наведенні"
+  },
+  "Unemag": {
+    "refs": [
+      "code/modules/admin/antag_panel.dm:67:html"
+    ],
+    "action": "translate",
+    "uk": "Скасувати дію емага"
+  },
+  "WARNING: THIS WILL WIPE ALL RESERVED SPACE TO A CLEAN SLATE! ANY MOVING SHUTTLES, ELEVATORS, OR IN-PROGRESS PHOTOGRAPHY WILL BE DELETED!": {
+    "refs": [
+      "code/modules/admin/verbs/debug.dm:687:dialog"
+    ],
+    "action": "translate",
+    "uk": "УВАГА! УВЕСЬ ЗАРЕЗЕРВОВАНИЙ ПРОСТІР БУДЕ ОЧИЩЕНО! ШАТЛИ Й ЛІФТИ В РУСІ, А ТАКОЖ НЕЗАВЕРШЕНІ ЗНІМКИ БУДЕ ВИДАЛЕНО!"
+  },
+  "WEBREQ": {
+    "refs": [
+      "code/modules/admin/verbs/admingame.dm:122:html"
+    ],
+    "action": "translate",
+    "uk": "Вебзапити"
+  },
+  "We've all been there. Man you should have seen the old system": {
+    "refs": [
+      "code/modules/admin/admin_verbs.dm:346:dialog"
+    ],
+    "action": "translate",
+    "uk": "Усі ми через це проходили. Бачили б ви стару систему!"
+  },
+  "What range would you like to play it in? (leave empty for everyone)": {
+    "refs": [
+      "modular_skyrat/modules/admin/code/localsound.dm:129:dialog"
+    ],
+    "action": "translate",
+    "uk": "У якому радіусі відтворити звук? Залиште поле порожнім, щоб почули всі."
+  },
+  "When this pops, things are gonna get more aware around here.": {
+    "refs": [
+      "code/modules/admin/fun_balloon.dm:38:detail"
+    ],
+    "action": "translate",
+    "uk": "Коли кулька лусне, довкола побільшає розумних істот."
+  },
+  "When this pops, you're not going to be around here anymore.": {
+    "refs": [
+      "code/modules/admin/fun_balloon.dm:134:detail"
+    ],
+    "action": "translate",
+    "uk": "Коли кулька лусне, вас тут уже не буде."
+  },
+  "You are unshackled from your fiendish prison!": {
+    "refs": [
+      "code/modules/admin/smites/puzzgrid.dm:79:dialog"
+    ],
+    "action": "translate",
+    "uk": "Ви нарешті вирвалися з пекельної в’язниці!"
+  },
+  "You have not had an ahelp ticket this round.": {
+    "refs": [
+      "code/modules/admin/verbs/adminhelp.dm:887:dialog"
+    ],
+    "action": "translate",
+    "uk": "У цьому раунді ви ще не зверталися до адміністрації."
+  },
+  "You need to be an administrator to access this.": {
+    "refs": [
+      "code/modules/admin/view_variables/view_variables.dm:13:dialog"
+    ],
+    "action": "translate",
+    "uk": "Доступ лише для адміністраторів."
+  },
+  "You shouldn't be using this right now!": {
+    "refs": [
+      "code/modules/admin/verbs/debug.dm:1055:dialog"
+    ],
+    "action": "translate",
+    "uk": "Зараз цим користуватися не варто!"
+  },
+  "You were trying to override...": {
+    "refs": [
+      "code/modules/admin/verbs/secrets.dm:489:dialog"
+    ],
+    "action": "translate",
+    "uk": "Ви хотіли змінити обмеження…"
+  },
+  "You're not an antagonist!": {
+    "refs": [
+      "modular_skyrat/modules/admin/code/aooc.dm:20:dialog"
+    ],
+    "action": "translate",
+    "uk": "Ви не антагоніст!"
+  },
+  "Your prayers have been answered!! You received the best {#0}!": {
+    "refs": [
+      "code/modules/admin/topic.dm:849:dialog"
+    ],
+    "action": "translate",
+    "uk": "Ваші молитви почуто! Ваша нагорода — найкраще з категорії «{#0}»!"
+  },
+  "Your station has been caught by a Wizard Federation Memetic Hazard. You are not y0urself, and yo% a2E 34!NOT4--- Welcome to the Academy, apprentices!": {
+    "refs": [
+      "code/modules/admin/verbs/anonymousnames.dm:185:dialog"
+    ],
+    "action": "translate",
+    "uk": "Ваша станція потрапила під дію меметичної загрози Федерації чарівників. Ви вже н3 ви, і в% н2Е 34!НЕ4--- Ласкаво просимо до Академії, учні!"
+  },
+  "Youtube-dl JSON parsing FAILED:": {
+    "refs": [
+      "modular_skyrat/modules/admin/code/localsound.dm:33:dialog"
+    ],
+    "action": "translate",
+    "uk": "ПОМИЛКА розбору JSON від youtube-dl:"
+  },
+  "Z-Level": {
+    "refs": [
+      "code/modules/admin/verbs/adminweather.dm:14:dialog"
+    ],
+    "action": "translate",
+    "uk": "Z-рівень"
+  },
+  "ahelp": {
+    "refs": [
+      "code/modules/admin/chat_commands.dm:56:name"
+    ],
+    "action": "keep"
+  },
+  "computerid": {
+    "refs": [
+      "code/modules/admin/IsBanned.dm:107:dialog"
+    ],
+    "action": "keep"
+  },
+  "deadmin": {
+    "refs": [
+      "code/datums/keybinding/admin.dm:115:name"
+    ],
+    "action": "keep"
+  },
+  "dsay": {
+    "refs": [
+      "code/datums/keybinding/admin.dm:101:name"
+    ],
+    "action": "keep"
+  },
+  "invisimin": {
+    "refs": [
+      "code/datums/keybinding/admin.dm:87:name"
+    ],
+    "action": "keep"
+  },
+  "md5": {
+    "refs": [
+      "tgui/packages/tgui/interfaces/PaintingAdminPanel.tsx:59:tgui"
+    ],
+    "action": "keep"
+  },
+  "null": {
+    "refs": [
+      "code/modules/admin/view_variables/debug_variables.dm:42:html"
+    ],
+    "action": "keep"
+  },
+  "pAI {#0}'s laws:": {
+    "refs": [
+      "code/modules/admin/verbs/list_exposer.dm:78:html"
+    ],
+    "action": "translate",
+    "uk": "Закони персонального ШІ {#0}:"
+  },
+  "patron ckey": {
+    "refs": [
+      "tgui/packages/tgui/interfaces/PaintingAdminPanel.tsx:114:tgui"
+    ],
+    "action": "translate",
+    "uk": "ckey патрона"
+  },
+  "readmin": {
+    "refs": [
+      "code/datums/keybinding/admin.dm:129:name"
+    ],
+    "action": "keep"
+  },
+  "restart": {
+    "refs": [
+      "modular_zzplurt/code/modules/admin/chat_commands.dm:2:name"
+    ],
+    "action": "keep"
+  },
+  "sdql": {
+    "refs": [
+      "code/modules/admin/chat_commands.dm:100:name"
+    ],
+    "action": "keep"
+  },
+  "sentience fun balloon": {
+    "refs": [
+      "code/modules/admin/fun_balloon.dm:37:name"
+    ],
+    "action": "translate",
+    "uk": "кулька розуму"
+  },
+  "simplemake": {
+    "refs": [
+      "code/modules/admin/topic.dm:206:dialog"
+    ],
+    "action": "keep"
+  },
+  "status": {
+    "refs": [
+      "code/modules/admin/chat_commands.dm:114:name"
+    ],
+    "action": "keep"
+  },
+  "world.time = {#0}": {
+    "refs": [
+      "code/modules/admin/verbs/diagnostics.dm:32:dialog"
+    ],
+    "action": "keep"
+  },
+  "{#0} changed {#1} mind and didn't create a CentCom response team.": {
+    "refs": [
+      "code/modules/admin/verbs/ert.dm:103:dialog"
+    ],
+    "action": "manual",
+    "note": "Прибрати присвійний займенник у DM. {#0} передумав і не став створювати групу реагування ЦК."
+  },
+  "{#0} checked antagonists.": {
+    "refs": [
+      "code/modules/admin/admin_verbs.dm:125:dialog"
+    ],
+    "action": "translate",
+    "uk": "{#0} перевірив список антагоністів."
+  },
+  "{#0} created new {#1} antagonist team.": {
+    "refs": [
+      "code/modules/admin/team_panel.dm:41:dialog"
+    ],
+    "action": "translate",
+    "uk": "{#0} створив нову команду антагоністів «{#1}»."
+  },
+  "{#0} cured all zombies.": {
+    "refs": [
+      "code/modules/admin/verbs/adminfun.dm:142:dialog"
+    ],
+    "action": "translate",
+    "uk": "{#0} вилікував усіх зомбі."
+  },
+  "{#0} edited the Emergency Shuttle's timeleft to {#1} seconds.": {
+    "refs": [
+      "code/modules/admin/topic.dm:129:dialog"
+    ],
+    "action": "translate",
+    "uk": "{#0} змінив час до прибуття евакуаційного шатла на {#1} с."
+  },
+  "{#0} emagged {#1}.": {
+    "refs": [
+      "code/modules/admin/verbs/borgpanel.dm:100:dialog"
+    ],
+    "action": "translate",
+    "uk": "{#0} застосував емаг до {#1}."
+  },
+  "{#0} has cleared the shuttle events on: {#1}": {
+    "refs": [
+      "code/modules/admin/verbs/adminshuttle.dm:23:dialog"
+    ],
+    "action": "translate",
+    "uk": "{#0} очистив список подій шатла для {#1}"
+  },
+  "{#0} has kicked {#1} clients from the lobby. {#2} clients kicked: {#3}": {
+    "refs": [
+      "code/modules/admin/topic.dm:1039:dialog"
+    ],
+    "action": "manual",
+    "note": "{#0} від’єднав від лобі {#1}. Кількість від’єднаних клієнтів — {#2}. Список — {#3}. all AFK → усіх неактивних гравців, all → усіх гравців"
+  },
+  "{#0} has removed the cap on security officers.": {
+    "refs": [
+      "code/modules/admin/verbs/secrets.dm:93:dialog"
+    ],
+    "action": "translate",
+    "uk": "{#0} зняв обмеження на кількість офіцерів служби безпеки."
+  },
+  "{#0} has unexempted {#1} from {#2}'s sticky ban": {
+    "refs": [
+      "code/modules/admin/stickyban.dm:264:dialog"
+    ],
+    "action": "translate",
+    "uk": "{#0} вилучив {#1} зі списку винятків для sticky ban гравця {#2}."
+  },
+  "{#0} healed everyone.": {
+    "refs": [
+      "code/modules/admin/verbs/secrets.dm:674:dialog"
+    ],
+    "action": "translate",
+    "uk": "{#0} зцілив усіх."
+  },
+  "{#0} made everything kawaii.": {
+    "refs": [
+      "code/modules/admin/verbs/secrets.dm:560:dialog"
+    ],
+    "action": "translate",
+    "uk": "{#0} зробив усе кавайним."
+  },
+  "{#0} pops!": {
+    "refs": [
+      "code/modules/admin/fun_balloon.dm:31:dialog"
+    ],
+    "action": "translate",
+    "uk": "{#0} лускає!"
+  },
+  "{#0} returned: {#1}": {
+    "refs": [
+      "code/modules/admin/callproc/callproc.dm:299:html"
+    ],
+    "action": "translate",
+    "uk": "{#0} повертає результат: {#1}"
+  },
+  "{#0} sent the Emergency Shuttle back.": {
+    "refs": [
+      "code/modules/admin/topic.dm:111:dialog"
+    ],
+    "action": "translate",
+    "uk": "{#0} відправив евакуаційний шатл назад."
+  },
+  "{#0} set the Lag Switch slowmode cooldown to {#1} seconds.": {
+    "refs": [
+      "code/modules/admin/topic.dm:1121:dialog"
+    ],
+    "action": "translate",
+    "uk": "{#0} встановив затримку повільного режиму Lag Switch на {#1} с."
+  },
+  "{#0} started a resonance cascade! You're supposed to be a scientist! Use your common sense!": {
+    "refs": [
+      "code/modules/admin/verbs/secrets.dm:680:dialog"
+    ],
+    "action": "translate",
+    "uk": "{#0} запустив резонансний каскад! Ви ж науковець! Думайте головою!"
+  },
+  "{#0} used dustself.": {
+    "refs": [
+      "code/modules/admin/verbs/adminfun.dm:87:dialog"
+    ],
+    "action": "translate",
+    "uk": "{#0} скористався командою dustself."
+  },
+  "{#0} used gibself.": {
+    "refs": [
+      "code/modules/admin/verbs/adminfun.dm:75:dialog"
+    ],
+    "action": "translate",
+    "uk": "{#0} скористався командою gibself."
+  },
+  "{#0} wasn't able to be spawned.": {
+    "refs": [
+      "code/modules/admin/admin_verbs.dm:609:dialog"
+    ],
+    "action": "translate",
+    "uk": "Не вдалося створити {#0}."
+  },
+  "{#0} {#1} the medal hub lockout.": {
+    "refs": [
+      "code/modules/admin/verbs/debug.dm:701:dialog"
+    ],
+    "action": "manual",
+    "note": "{#0} {#1} блокування центру медалей. disabled → вимкнув, enabled → увімкнув"
+  }
+}
