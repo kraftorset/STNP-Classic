@@ -1,22 +1,21 @@
 <p align="center">
-  <img src=".github/images/classic.svg" width="100%" alt="STNP Classic · Space Station 13 — нічна Троєщина під зорями">
+  <img src=".github/images/classic.svg" width="100%" alt="STNP Classic · Space Station 13">
 </p>
+
+<p align="center"><strong>Українська</strong> · <a href="README.en.md">English</a></p>
 
 <h1 align="center">STNP Classic</h1>
 
-<p align="center">
-  <strong>Українська збірка Space Station 13 на BYOND</strong><br>
-  Social-Troieshchyna National Party
-</p>
+<p align="center"><strong>Українська збірка Space Station 13 на BYOND</strong><br>Social-Troieshchyna National Party</p>
 
 <p align="center">
-  <a href="https://github.com/kraftorset/STNP-Classic/archive/refs/heads/main.zip"><strong>Завантажити код</strong></a> ·
-  <a href="#перша-зміна">Перша зміна</a> ·
-  <a href="#стан-українського-перекладу">Переклад</a> ·
-  <a href="#збірка">Збірка</a> ·
-  <a href="#локальна-гра">Локальна гра</a> ·
-  <a href="https://github.com/kraftorset/STNP-Classic/issues">Issues</a>
+  <a href="dependencies.sh"><img alt="BYOND 516.1686" src="https://img.shields.io/badge/BYOND-516.1686-245687"></a>
+  <a href="https://github.com/kraftorset/STNP-Classic/tree/main"><img alt="Classic test build" src="https://img.shields.io/badge/Classic-test_build-d69c35"></a>
+  <a href="LICENSE"><img alt="AGPL v3" src="https://img.shields.io/badge/code-AGPL_v3-416978"></a>
+  <a href="https://github.com/kraftorset/STNP-Classic/commits/main/"><img alt="Latest commit" src="https://img.shields.io/github/last-commit/kraftorset/STNP-Classic"></a>
 </p>
+
+<p align="center"><a href="https://github.com/kraftorset/STNP-Classic/archive/refs/heads/main.zip"><strong>Завантажити код</strong></a> · <a href="#перша-зміна">Перша зміна</a> · <a href="#стан-українського-перекладу">Переклад</a> · <a href="#план-розвитку">План розвитку</a> · <a href="#збірка">Збірка</a> · <a href="#спільнота">Спільнота</a></p>
 
 > [!IMPORTANT]
 > **Тестова версія · Частковий переклад.** Меню й чимало описів доступні українською. Стіни, підлога, шлюзи та інші об’єкти станції досі мають англійські назви. Повний раунд із гравцями ще треба перевірити.
@@ -25,7 +24,7 @@
 
 На Лаваленді шахтарі Interdyne готують вантаж. У відкритому космосі екіпаж Deep Space 2 чекає на постачання. Між базами курсує один шатл, тож перш ніж оформити замовлення, узгодьте рейс по радіо й перевірте, з чийого бюджету підуть гроші.
 
-| | [Interdyne Frontier Base](modular_zzplurt/modules/interdyne/README.md) | [Deep Space 2](modular_zzplurt/modules/ds2/README.md) |
+| | <img src=".github/images/interdyne.svg" width="28" alt=""> <br> [Interdyne Frontier Base](modular_zzplurt/modules/interdyne/README.md) | <img src=".github/images/ds2.svg" width="28" alt=""> <br> [Deep Space 2](modular_zzplurt/modules/ds2/README.md) |
 | --- | --- | --- |
 | Де шукати | На поверхні Лаваленду | У відкритому космосі |
 | Чим зайнятися | Виконувати контракти, експортувати товари, замовляти спорядження | Координувати екіпаж, приймати вантажі, розвивати технології Cybersun |
@@ -50,14 +49,17 @@
 
 **Що ще англійською?** Під час огляду [стіни](code/game/turfs/closed/walls.dm#L1-L3) ви побачите `wall` та опис *A huge chunk of iron used to separate rooms.* Схожа ситуація з вікнами, меблями, автоматами й комп’ютерами. Навіть якщо меню термінала українською, назва самого термінала може залишатися англійською.
 
-**Станом на 26 грудня 2026 року** для портативних предметів у коді знайшли такі збіги з [каталогом огляду](modular_zzplurt/code/localization/loadout.generated.dm).
+**Перевірка від 26 грудня 2026 року.** Ми зіставили назви й описи з коду зі [словником огляду предметів](modular_zzplurt/code/localization/loadout.generated.dm) та [перекладами об’єктів](modular_zzplurt/code/localization/quirks.generated.dm). Нуль означає, що для перевірених назв у цих словниках немає збігів.
 
-| Поле | Знайдено в коді | Є запис у каталозі | Немає запису |
-| --- | ---: | ---: | ---: |
-| Назва | 13 374 | 9 803 (73,3%) | **3 571** |
-| Опис | 10 396 | 7 707 (74,1%) | **2 689** |
+| Поле | У коді | У словнику | Бракує | Покриття |
+| --- | ---: | ---: | ---: | --- |
+| Назви предметів | 13 374 | 9 803 | **3 571** | ![73,3%](.github/images/names.svg) 73,3% |
+| Описи предметів | 10 396 | 7 707 | **2 689** | ![74,1%](.github/images/descriptions.svg) 74,1% |
+| Назви стін | 39 | 0 | **39** | ![0%](.github/images/environment.svg) 0% |
+| Назви підлог | 196 | 0 | **196** | ![0%](.github/images/environment.svg) 0% |
+| Назви шлюзів | 78 | 0 | **78** | ![0%](.github/images/environment.svg) 0% |
 
-Ці відсотки стосуються лише перевірених полів предметів. **Загальний відсоток перекладу гри невідомий.**
+Враховано лише поля, явно задані в коді. **Загальний відсоток перекладу гри невідомий.**
 
 <details>
 <summary><strong>Оточення станції · стіни, підлога, меблі й техніка</strong></summary>
@@ -149,9 +151,21 @@ python3 tools/localization/statpanel_catalog.py --catalog tools/localization/sta
 
 Помітили неточність? [Повідомте про помилку перекладу](https://github.com/kraftorset/STNP-Classic/issues/new). Додайте оригінальний текст, назву вікна та дію, після якої з’явилося повідомлення.
 
+## План розвитку
+
+- [x] Відокремити Classic у власний репозиторій і налаштувати окреме збереження персонажів.
+- [x] Додати перемикання УКР / EN та перевірки профілів.
+- [ ] Перекласти базове оточення станції, починаючи зі стін, підлоги й шлюзів.
+- [ ] Перевірити в грі назви та описи предметів, яких бракує в словнику.
+- [ ] Завершити перегляд успадкованих ресурсів і провести повний тестовий раунд із гравцями.
+
+**Історія змін** · [Перша публічна збірка](https://github.com/kraftorset/STNP-Classic/commit/a45020c1) · [Аудит перекладу](https://github.com/kraftorset/STNP-Classic/commit/b6693bd3) · [Усі коміти](https://github.com/kraftorset/STNP-Classic/commits/main/)
+
 ## Збірка
 
-Classic — самостійна редакція на основі [SPLURT Station](https://github.com/SPLURT-Station/S.P.L.U.R.T-tg), [Bubberstation](https://github.com/Bubberstation/Bubberstation) і [/tg/station](https://github.com/tgstation/tgstation). Основні модулі ERP вилучено. Файл `tgstation.dme` збирає Classic без додаткових прапорців.
+Спрощена схема походження · [/tg/station](https://github.com/tgstation/tgstation) → [Bubberstation](https://github.com/Bubberstation/Bubberstation) → [SPLURT Station](https://github.com/SPLURT-Station/S.P.L.U.R.T-tg) → **STNP Classic**
+
+Classic збирається як самостійна редакція. Основні модулі ERP вилучено. Файл `tgstation.dme` збирає Classic без додаткових прапорців.
 
 [Завантажте ZIP](https://github.com/kraftorset/STNP-Classic/archive/refs/heads/main.zip) або клонуйте репозиторій.
 
@@ -188,7 +202,13 @@ cd STNP-Classic
 
 Профілі Classic зберігаються в `data/stnp-classic/player_saves/`. Для тестування використовуйте новий профіль.
 
-## Участь у розробці
+## Спільнота
+
+**Дякуємо всій спільноті СТНП!** І тим, хто на першій зміні шукав, як відчинити шлюз, і тим, хто зупинився й показав. Усім, хто відіграє ролі, організовує зміни, тестує збірку, перекладає, малює, пише код або просто приходить пограти з друзями.
+
+Саме завдяки вам у кожної зміни є своя історія. Побачимось на станції!
+
+### Як долучитися
 
 [Правила внесення змін](.github/CONTRIBUTING.md) · [Повідомити про помилку](https://github.com/kraftorset/STNP-Classic/issues/new) · [Запити на злиття](https://github.com/kraftorset/STNP-Classic/pulls)
 
@@ -207,9 +227,7 @@ cd STNP-Classic
 
 У звіті вкажіть версію BYOND, кроки відтворення й очікуваний результат. Приберіть із журналів особисті дані та ключі доступу.
 
-## Контриб’ютори STNP
-
-- [@kraftorset](https://github.com/kraftorset) — розробка збірки та підтримка інфраструктури.
+[@kraftorset](https://github.com/kraftorset) — розробка збірки та підтримка інфраструктури.
 
 ## Авторство й ліцензії
 
